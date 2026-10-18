@@ -1,7 +1,7 @@
 # Sprint 1 — Selección de tecnologías y diseño inicial
 
 Número del sprint: 1  
-Duración: 1 semana  
+Duración: 2 semanas  
 Estado: En curso  
 
 ## Objetivo del sprint (Sprint Goal)
