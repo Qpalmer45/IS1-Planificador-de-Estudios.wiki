@@ -44,8 +44,8 @@ La comunicación entre JavaScript y Python se implementará mediante **fetch y p
 ## Scrum — evidencias del sprint
 ### Sprint Planning
 - Sprint Goal: Seleccionar tecnologías, definir la arquitectura base y diseñar/desarrollar registro, inicio de sesión, To-Dos, gestión de asignaturas y apartado individual por asignatura.
-- Sprint Backlog: enlazar las Issues y las tareas de investigación/diseño efectivamente asumidas.
-
+- Sprint Backlog completo: HU01, HU20, HU21, HU23 y HU28.
+- Capacidad estimada: 6 días de trabajo distribuidos entre los 5 integrantes del equipo.
 
 ### Sprint Review
 Mostrar comparación de tecnologías, decisión aprobada (si existe) y diseños/wireframes de las tres funcionalidades. Recoger feedback y cambios del Product Backlog.
