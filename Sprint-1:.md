@@ -13,10 +13,9 @@ Seleccionar la pila tecnológica de la aplicación y diseñar las funcionalidade
 - Registrar acuerdos, riesgos y tareas pendientes.
 
 ## Historias de usuario relacionadas
-- HU20 — Registro (Issue #20).
-- HU21 — Inicio de sesión (Issue #22).
-- HU28 — Lista de To-Dos (Issue #29).
-Revisar posibles solapamientos con HU27 — Lista de tareas (Issue #28) y aclarar si es la misma funcionalidad.
+- HU20 — Registro.
+- HU21 — Inicio de sesión.
+- HU28 — Lista de To-Dos.
 
 ## Tecnologías elegidas por el equipo
 La aplicación será **web**. Por decisión actual del equipo, se utilizarán **Python, HTML, CSS y JavaScript**, y **SQLite** como base de datos. Se elige **Flask** como framework ligero de servidor Python. No se han elegido otras dependencias adicionales.
