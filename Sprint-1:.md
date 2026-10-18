@@ -4,8 +4,6 @@ Número del sprint: 1
 Duración: 1 semana  
 Estado: En curso  
 
----
-
 ## Objetivo del sprint
 Seleccionar la pila tecnológica de la aplicación y diseñar las funcionalidades de registro, inicio de sesión y lista de To-Dos. El objetivo es obtener decisiones técnicas y diseños revisables, sin presuponer que se hayan implementado.
 
