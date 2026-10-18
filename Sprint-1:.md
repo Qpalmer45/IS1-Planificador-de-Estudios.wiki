@@ -43,7 +43,7 @@ La comunicación entre JavaScript y Python se implementará mediante **fetch y p
 
 ## Scrum — evidencias del sprint
 ### Sprint Planning
-- Sprint Goal: seleccionar tecnologías y diseñar registro, login y To-Dos.
+- Sprint Goal: Seleccionar tecnologías, definir la arquitectura base y diseñar/desarrollar registro, inicio de sesión, To-Dos, gestión de asignaturas y apartado individual por asignatura.
 - Sprint Backlog: enlazar las Issues y las tareas de investigación/diseño efectivamente asumidas.
 
 
