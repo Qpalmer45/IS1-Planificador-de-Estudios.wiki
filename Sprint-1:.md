@@ -5,7 +5,8 @@ Duración: 1 semana
 Estado: En curso  
 
 ## Objetivo del sprint
-Seleccionar la pila tecnológica de la aplicación y diseñar las funcionalidades de registro, inicio de sesión y lista de To-Dos. El objetivo es obtener decisiones técnicas y diseños revisables, sin presuponer que se hayan implementado.
+Objetivo del Sprint
+Seleccionar la pila tecnológica de la aplicación e implementar/diseñar la estructura base y las funcionalidades de registro, inicio de sesión, lista de To-Dos, gestión de asignaturas y apartado individual por asignatura. El objetivo es obtener decisiones técnicas, la base del proyecto y diseños revisables, sin presuponer que todas las funcionalidades estén totalmente finalizadas.
 
 ## Alcance
 - Seleccionar tecnologías básicas para una aplicación web y dejar documentadas las decisiones pendientes.
