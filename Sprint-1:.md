@@ -9,15 +9,18 @@ Seleccionar la pila tecnológica de la aplicación e implementar/diseñar la est
 
 ## Alcance
 - Seleccionar tecnologías básicas para una aplicación web y dejar documentadas las decisiones pendientes.
-- Diseñar el registro de usuarios.
-- Diseñar el inicio de sesión.
+- Diseñar y desarrollar el flujo de registro e inicio de sesión de usuarios.
+- Implementar la gestión básica de asignaturas y la vista individual detallada por materia.
 - Diseñar una lista de To-Dos convencional.
 - Registrar acuerdos, riesgos y tareas pendientes.
 
-## Historias de usuario relacionadas
-- HU20 — Registro.
-- HU21 — Inicio de sesión.
-- HU28 — Lista de To-Dos.
+## Sprint Backlog (Historias de Usuario del Sprint)
+Las 5 Historias de Usuario seleccionadas y asumidas por el equipo para este Sprint son:
+. HU01 - Gestión de asignaturas.
+. HU20 - Registro de usuario.
+. HU21 - Inicio de sesión.
+. HU23 - Apartado individual por asignatura.
+. HU27 - Lista de To-Dos rápida.
 
 ## Tecnologías elegidas por el equipo
 La aplicación será **web**. Por decisión actual del equipo, se utilizarán **Python, HTML, CSS y JavaScript**, y **SQLite** como base de datos. Se elige **Flask** como framework ligero de servidor Python. No se han elegido otras dependencias adicionales.
