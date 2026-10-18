@@ -16,11 +16,11 @@ Seleccionar la pila tecnológica de la aplicación e implementar/diseñar la est
 
 ## Sprint Backlog (Historias de Usuario del Sprint)
 Las 5 Historias de Usuario seleccionadas y asumidas por el equipo para este Sprint son:
-. HU01 - Gestión de asignaturas.
-. HU20 - Registro de usuario.
-. HU21 - Inicio de sesión.
-. HU23 - Apartado individual por asignatura.
-. HU27 - Lista de To-Dos rápida.
+- HU01 - Gestión de asignaturas.
+- HU20 - Registro.
+- HU21 - Inicio de sesión.
+- HU23 - Apartado individual por asignatura.
+- HU27 - Lista de To-Dos rápida.
 
 ## Tecnologías elegidas por el equipo
 La aplicación será **web**. Por decisión actual del equipo, se utilizarán **Python, HTML, CSS y JavaScript**, y **SQLite** como base de datos. Se elige **Flask** como framework ligero de servidor Python. No se han elegido otras dependencias adicionales.
