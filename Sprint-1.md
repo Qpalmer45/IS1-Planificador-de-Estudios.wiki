@@ -15,6 +15,7 @@ Las Historias de Usuario fueron redactadas utilizando la plantilla estándar: *"
 * Título descriptivo y código de identificación.
 * Criterios de aceptación iniciales.
 * Priorización dentro del backlog.
+
 Por ejemplo:
 Como usuario, quiero añadir, editar y eliminar **asignaturas** para indicar qué materias tengo que estudiar.
 
@@ -28,7 +29,9 @@ Como usuario, quiero añadir, editar y eliminar **asignaturas** para indicar qu�
 
 ## Tablero de Flujo de Trabajo (Workflow)
 Se habilitó la tabla de estado para la gestión del flujo de trabajo, permitiendo mover libremente las tareas e historias de usuario entre las distintas columnas según su estado de avance:
+<img width="1221" height="688" alt="asdfsdfafdas" src="https://github.com/user-attachments/assets/35c30d4c-e023-4ba5-adba-82e2171d5bc8" />
 
 ## Sprint Review
 * **Logros alcanzados:** Se cumplió el objetivo de planificación inicial del proyecto.
 * **Problemas encontrados:** Al ser la primera vez que se trabaja de este modo, el ritmo inicial fue lento y no se realizó desarrollo de código en este sprint.
+
