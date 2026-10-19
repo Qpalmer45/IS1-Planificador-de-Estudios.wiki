@@ -1,9 +1,8 @@
 # Sprint 1: Diseño y Definición del Backlog. Historias de usuario.
 
-* **Número del sprint:** 1.
-* **Duración:** 2 semanas(18/09/26-02/10/26).
-* **Metodología:** Scrum con tablero Kanban integrado[cite: 2, 4].
-* **Ubicación en documentación:** `docs/wiki/Sprint-1-Seleccion-de-Tecnologias-y-Diseno.md`[cite: 1].
+**Número del sprint:** 1.
+**Duración:** 2 semanas(18/09/26-02/10/26).
+**Estado:** terminado.
 
 ## Objetivo del Sprint (Sprint Goal)
 El objetivo del Sprint 1 fue establecer las bases metodológicas, funcionales y tecnológicas del proyecto[cite: 2, 4]:
