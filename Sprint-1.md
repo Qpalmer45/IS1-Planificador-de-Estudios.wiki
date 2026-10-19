@@ -5,23 +5,16 @@ Duración: 2 semanas(18/09/26-02/10/26).
 Estado: terminado.
 
 ## Objetivo del Sprint (Sprint Goal)
-El objetivo del Sprint 1 fue establecer las bases metodológicas, funcionales y tecnológicas del proyecto[cite: 2, 4]:
-* Definir las 20 Historias de Usuario (HU) iniciales del Product Backlog y registrarlas como Issues en GitHub[cite: 2].
-* Configurar el tablero Kanban en GitHub Projects para gestionar el flujo de trabajo (Workflow)[cite: 2, 4].
-* Definir la arquitectura inicial y las tecnologías del proyecto[cite: 1, 2].
-
-## Equipo Scrum y Roles
-* **Integrantes del equipo:** Joaquín Palmer Pifarré, Antonio Bucciarelli Imbrondone, Yong Sheng Zhou Zhou, Pablo Pérez Roldán y Andrés Fernández Cordero[cite: 2].
-* **Estructura del equipo:** Equipo autoorganizado y multifuncional orientado a la entrega ágil[cite: 4].
-
-## Eventos del Sprint
-* **Sprint Planning:** Identificación, redacción, estimación y priorización de las 20 Historias de Usuario iniciales del Product Backlog[cite: 2, 4].
-* **Daily Scrum:** Breves reuniones diarias de sincronización de 15 minutos para evaluar el progreso hacia el objetivo del Sprint[cite: 4].
-* **Sprint Review:** Demostración del Product Backlog completado y validación de la configuración del tablero de GitHub Projects[cite: 2, 4].
-* **Sprint Retrospective:** Análisis del desempeño del equipo, destacando la organización inicial y estableciendo políticas explicitas de trabajo[cite: 4].
+Establecer la visión general de la idea del proyecto, además de sus funcionalidad y product backlog inicial:
+* Definir las Historias de Usuario iniciales del Product Backlog y registrarlas como Issues en GitHub.
+* Configurar el tablero Kanban en GitHub Projects para gestionar el flujo de trabajo (Workflow).
+* Empezar la documentación en Github (además de las Historias de Usuario, el read.me, licencia, etc).
 
 ## Product Backlog e Historias de Usuario (Issues)
-Las Historias de Usuario fueron redactadas utilizando la plantilla estándar: *"Como [rol], quiero [acción], para [beneficio]"*[cite: 3, 4, 5, 6] y estructuradas según los criterios INVEST (Independientes, Negociables, Valiosas, Estimables, Pequeñas y Verificables)[cite: 3, 5].
+Las Historias de Usuario fueron redactadas utilizando la plantilla estándar: *"Como [rol], quiero [acción], para [beneficio]"* y estructuradas según los criterios INVEST (Independientes, Negociables, Valiosas, Estimables, Pequeñas y Verificables). En ellas se incluye además:
+* Título descriptivo y código de identificación.
+* Criterios de aceptación iniciales.
+* Priorización dentro del backlog.
 
 | ID Issue | Historia de Usuario | Valor / Prioridad | Estimación | Criterios de Aceptación / Estado |
 |---|---|---|---|---|
@@ -46,5 +39,15 @@ Las Historias de Usuario fueron redactadas utilizando la plantilla estándar: *"
 | #19 | **Como** usuario, **quiero** opción de modo oscuro, **para** adaptar la interfaz a mis preferencias[cite: 3, 4, 5, 6]. | Baja | 1 pt | Selector de tema claro / oscuro. (Completado)[cite: 2, 4]. |
 | #20 | **Como** usuario, **quiero** recuperar mi contraseña, **para** volver a acceder si la olvido[cite: 3, 4, 5, 6]. | Media | 3 pts | Proceso de restablecimiento mediante email. (Completado)[cite: 2, 4]. |
 
-## 6. Flujo de Trabajo y Tablero Kanban (Workflow)
-Para optimizar el flujo de trabajo, se utilizó un tablero Kanban dentro de GitHub Projects estructurado en las siguientes columnas[cite: 2, 4]:
+## Tablero de Flujo de Trabajo (Workflow)
+Se habilitó la tabla de estado para la gestión del flujo de trabajo, permitiendo mover libremente las tareas e historias de usuario entre las distintas columnas según su estado de avance:
+
+| Product Backlog | In Progress | Review / Testing | Done |
+| :--- | :--- | :--- | :--- |
+| Definición de interfaz | Configuración del entorno | Revisión de requisitos | Idea general del proyecto |
+| Modelo de datos inicial | - | - | Redacción de Historias de Usuario |
+| Funcionalidades del planificador | - | - | Creación del tablero Workflow |
+
+## Sprint Review
+* **Logros alcanzados:** Se cumplió el objetivo de planificación inicial del proyecto.
+* **Problemas encontrados:** Al ser la primera vez que se trabaja de este modo, el ritmo inicial fue lento y no se realizó desarrollo de código en este sprint.
