@@ -10,6 +10,10 @@ Establecer la visión general de la idea del proyecto, además de sus funcionali
 * Configurar el tablero Kanban en GitHub Projects para gestionar el flujo de trabajo (Workflow).
 * Empezar la documentación en Github (además de las Historias de Usuario, el read.me, licencia, etc).
 
+## Sprint Review
+* **Logros alcanzados:** Se cumplió el objetivo de planificación inicial del proyecto.
+* **Problemas encontrados:** Al ser la primera vez que se trabaja de este modo, el ritmo inicial fue lento y no se realizó desarrollo de código en este sprint.
+
 ## Product Backlog e Historias de Usuario (Issues)
 Las Historias de Usuario fueron redactadas utilizando la plantilla estándar: *"Como [rol], quiero [acción], para [beneficio]"* y estructuradas según los criterios INVEST (Independientes, Negociables, Valiosas, Estimables, Pequeñas y Verificables). En ellas se incluye además:
 * Título descriptivo y código de identificación.
@@ -30,8 +34,4 @@ Por ejemplo:
 ## Tablero de Flujo de Trabajo (Workflow)
 Se habilitó la tabla de estado para la gestión del flujo de trabajo, permitiendo mover libremente las tareas e historias de usuario entre las distintas columnas según su estado de avance:
 <img width="1221" height="688" alt="asdfsdfafdas" src="https://github.com/user-attachments/assets/35c30d4c-e023-4ba5-adba-82e2171d5bc8" />
-
-## Sprint Review
-* **Logros alcanzados:** Se cumplió el objetivo de planificación inicial del proyecto.
-* **Problemas encontrados:** Al ser la primera vez que se trabaja de este modo, el ritmo inicial fue lento y no se realizó desarrollo de código en este sprint.
 
