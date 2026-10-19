@@ -48,7 +48,7 @@ Se ha estimado la probabilidad de que el riesgo se haga real y la gravedad de su
 | **R3** | Conflictos en GitHub | Ocasional | Menor | **L** (Bajo) |
 | **R8** | Bajo rendimiento del calendario | Remoto | Insignificante | **T** (Tolerable) |
 
-*(Leyenda Probabilidad: Frecuente, Probable, Ocasional, Remoto, Improbable. Gravedad: Catastrófico, Crítico, Serio, Menor, Insignificante).*
+*(Leyenda de Probabilidad: Frecuente, Probable, Ocasional, Remoto, Improbable. Gravedad: Catastrófico, Crítico, Serio, Menor, Insignificante).*
 
 ---
 
