@@ -1,7 +1,7 @@
 # Sprint 2 — Selección de tecnologías y diseño inicial
 
 Número del sprint: 2  
-Duración: 2 semanas  
+Duración: 2 semanas (02/10/2026 - 20/10/2026)  
 Estado: En curso  
 
 ## Objetivo del sprint (Sprint Goal)
