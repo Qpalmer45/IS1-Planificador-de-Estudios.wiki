@@ -16,8 +16,8 @@ Las Historias de Usuario fueron redactadas utilizando la plantilla estándar: *"
 * Criterios de aceptación iniciales.
 * Priorización dentro del backlog.
 
-Por ejemplo:
-Como usuario, quiero añadir, editar y eliminar **asignaturas** para indicar qué materias tengo que estudiar.
+Por ejemplo:  
+"Como usuario, quiero añadir, editar y eliminar **asignaturas** para indicar qué materias tengo que estudiar."
 
 **Valor:** Muy alto
 **Estimación:** 1 día
