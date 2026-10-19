@@ -15,7 +15,7 @@ Dado que el proyecto utiliza Scrum, la monitorización de estos riesgos se integ
 Se han identificado los siguientes elementos de riesgo específicos que podrían comprometer el éxito del proyecto. Se han clasificado según su naturaleza (Proyecto, Técnicos, Negocio/Académico):
 
 ### Riesgos del Proyecto
-*   **[R1] Subestimación del tiempo de desarrollo:** Al tener Sprints de solo 1 semana, es altamente probable que las historias de usuario de la generación automática de horarios no quepan en un solo iteración.
+*   **[R1] Subestimación del tiempo de desarrollo:** Al tener Sprints de solo 2 semana y no tener experiencia previa, es altamente probable que las historias de usuario elegidas para desarrollar en un Sprint no puedan terminarse o las planificaciones y estimaciones de tiempo sean erróneas.
 *   **[R2] Falta de disponibilidad del equipo:** Bajas por enfermedad o solapamiento con épocas de exámenes parciales en la UCM, reduciendo la capacidad del equipo (5 personas).
 *   **[R3] Conflictos de control de versiones:** Pérdida de trabajo o retrasos severos debido a una mala gestión de ramas y *merges* en GitHub por falta de coordinación.
 
@@ -39,13 +39,13 @@ Se ha estimado la probabilidad de que el riesgo se haga real y la gravedad de su
 |:---|:---|:---|:---|:---:|
 | **R5** | Complejidad del algoritmo | Probable | Crítico | **IN** (Intolerable) |
 | **R1** | Subestimación de tiempos (Sprints cortos) | Frecuente | Serio | **H** (Alto) |
+| **R2** | Falta disponibilidad por exámenes | Probable | Serio | **H** (Alto) |
 | **R4** | Cambio a Flask / Inexperiencia técnica | Probable | Serio | **H** (Alto) |
 | **R9** | Producto no acorde a rúbrica de evaluación | Remoto | Catastrófico | **H** (Alto) |
-| **R10**| Abandono de miembro del equipo | Ocasional | Crítico | **H** (Alto) |
 | **R7** | Cambios continuos en requisitos | Ocasional | Serio | **M** (Medio) |
-| **R2** | Falta disponibilidad por exámenes | Probable | Menor | **L** (Bajo) |
 | **R6** | Dificultades integración Front/Back | Ocasional | Menor | **L** (Bajo) |
 | **R3** | Conflictos en GitHub | Ocasional | Menor | **L** (Bajo) |
+| **R10**| Abandono de miembro del equipo | Remoto | Crítico | **L** (Bajo) |
 | **R8** | Bajo rendimiento del calendario | Remoto | Insignificante | **T** (Tolerable) |
 
 *(Leyenda de Probabilidad: Frecuente, Probable, Ocasional, Remoto, Improbable. Gravedad: Catastrófico, Crítico, Serio, Menor, Insignificante).*
@@ -59,13 +59,13 @@ Aplicando el **Principio de Pareto (Regla 80-20)**, deducimos que el 80% del pel
 1. **[R5]** Complejidad del algoritmo de priorización (Nivel IN).
 2. **[R1]** Subestimación de tiempos en Sprints (Nivel H).
 3. **[R4]** Inexperiencia técnica por cambio a Flask (Nivel H).
-4. **[R10]** Abandono de un miembro del equipo (Nivel H).
+4. **[R2]** Falta de disponibilidad del equipo (Nivel H).
 5. **[R9]** Producto no acorde a la rúbrica (Nivel H).
 
 ---
 
 ## 5. Plan de Reducción, Supervisión y Gestión del Riesgo (RSGR)
-A continuación, se detalla el plan de acción táctico para los 3 riesgos técnicos y de proyecto más graves (Top 3) detectados. Se ha optado por una estrategia de **Control/Mitigación**.
+A continuación, se detalla el plan de acción táctico para los 4 riesgos técnicos y de proyecto más graves (Top 3) detectados. Se ha optado por una estrategia de **Control/Mitigación**.
 
 ### 3.1 Riesgo 1: [R5] Complejidad del algoritmo de priorización (IN)
 *   **3.1.1 Reducción:** Prototipado iterativo. Se comenzará en el Sprint 2 con un algoritmo "ficticio" o de reglas extremadamente simples. Solo se añadirá complejidad matemática en los últimos sprints cuando la base de la app esté estable. Aplicación de desarrollo incremental extremo.
@@ -82,11 +82,19 @@ A continuación, se detalla el plan de acción táctico para los 3 riesgos técn
 *   **3.3.2 Supervisión:** En las revisiones de código previas a aprobar *Pull Requests* en GitHub. El Scrum Master verificará en las *Sprint Retrospectives* el nivel de confort del equipo con las herramientas.
 *   **3.3.3 Gestión (Contingencia):** Si Flask resulta inabarcable en el marco de tiempo, se transferirá el riesgo simplificando la arquitectura técnica: se eliminará el backend complejo y se utilizará *LocalStorage* en el navegador o un backend genérico "BaaS" muy básico solo para poder pasar la evaluación.
 
+### 3.4 Riesgo 4: [R2] Falta de disponibilidad del equipo (H).
+* **3.4.1 Mantener un **Calendario Global del Equipo** donde cada miembro registre con 2 semanas de antelación las fechas clave de exámenes o entregas universitarias y reducir la capacidad planificada en las reuniones de *Sprint Planning* de aquellas semanas de alta carga académica externa.
+* **3.4.2 Supervisión (Métricas y alertas):**
+  * Preguntar explícitamente en el *Sprint Planning*: *"¿Cuál es la disponibilidad real de cada miembro en horas para esta semana?"*.
+  * Detectar impedimentos de disponibilidad personal durante las reuniones diarias (*Daily Scrum*).
+* **3.4.3 Gestión (Plan de contingencia):**
+  * Redistribuir las tareas pendientes del miembro afectado entre el resto del equipo o cambiar la carga de un sprint a otro momento con mayor tiempo libre para todos los miembros.
+
 ---
 
 ## 6. Monitorización de Riesgos dentro del Marco Scrum
-Para asegurar que este documento no quede en el olvido, la monitorización continua se insertará en las ceremonias ágiles:
+Para asegurar que este documento no quede en el olvido, la monitorización y actualización continua se intentarán aplicar según la metodología ágil:
 
-*   **Sprint Planning:** Antes de comprometer el *Sprint Backlog*, el equipo revisará brevemente la tabla Top 5 de riesgos para asegurar que no se están asumiendo tareas que detonen de golpe los riesgos IN o H.
-*   **Daily Scrum:** Se utilizará el enfoque basado en flujo. Ante las preguntas habituales, si un miembro menciona un bloqueo prolongado (ej. *estoy atascado con SQLAlchemy*), el *Scrum Master* identificará inmediatamente que se está materializando el **[R4]**, aplicandoPair Programming en ese momento.
+*   **Sprint Planning:** Antes de comprometer el *Sprint Backlog*, el equipo revisará brevemente la tabla de riesgos para asegurar que no se están asumiendo tareas que detonen de golpe los riesgos IN o H.
+*   **Daily Scrum:** Se utilizarán las reuniones para comprobar que no existen problemas relacionados a los riesgos mencionados y en su caso, aplicar o buscar soluciones.
 *   **Sprint Retrospective:** Se reservarán los últimos 10 minutos para evaluar si la probabilidad o las consecuencias de los riesgos documentados han subido o bajado. Si se detectan nuevos, se actualizará el Plan RSGR.
