@@ -1,8 +1,8 @@
 # Sprint 1 - Diseño y Definición del Backlog. Historias de usuario.
 
-Número del sprint: 1.
-Duración: 2 semanas(18/09/26-02/10/26).
-Estado: terminado.
+Número del sprint: 1.  
+Duración: 2 semanas(18/09/26-02/10/26).  
+Estado: terminado.  
 
 ## Objetivo del Sprint (Sprint Goal)
 Establecer la visión general de la idea del proyecto, además de sus funcionalidad y product backlog inicial:
