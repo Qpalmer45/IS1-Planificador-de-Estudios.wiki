@@ -1,6 +1,6 @@
 # Sprint 2 — Selección de tecnologías y diseño inicial
 
-Número del sprint: 1  
+Número del sprint: 2  
 Duración: 2 semanas  
 Estado: En curso  
 
