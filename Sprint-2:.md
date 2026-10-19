@@ -63,9 +63,9 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 - Inicio de sesión:  
 <img width="768" height="786" alt="login" src="https://github.com/user-attachments/assets/5b9a2ae2-3fd5-4683-9e6c-2be7d10643f9" />
 - Menú principal:  
-<img width="1900" height="944" alt="home" src="https://github.com/user-attachments/assets/68189f7b-7ee4-45e0-9e50-6cfb5854b61b" />
+<img width="1000" height="800" alt="home" src="https://github.com/user-attachments/assets/68189f7b-7ee4-45e0-9e50-6cfb5854b61b" />
 - Lista de to-do:  
-<img width="1908" height="941" alt="to do" src="https://github.com/user-attachments/assets/234da83d-5e24-4425-924a-1e649a41ae6f" />
+<img width="1000" height="800" alt="to do" src="https://github.com/user-attachments/assets/234da83d-5e24-4425-924a-1e649a41ae6f" />
 
 ### Sprint Retrospective
 (Se completará al finalizar el Sprint)
