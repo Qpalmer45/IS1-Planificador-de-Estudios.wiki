@@ -61,11 +61,11 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 -Se completaron las historias de usuario HU01, HU20, HU21 y HU27 mientras que la HU23(apartado por asignatura) sigue en progreso, teniendo ya su pestaña dentro de la aplicación web.  
 **Demostración de cómo se ve el proyecto tras este Sprint**  
 - Inicio de sesión:  
-<img width="768" height="786" alt="login" src="https://github.com/user-attachments/assets/5b9a2ae2-3fd5-4683-9e6c-2be7d10643f9" />
+<img width="768" height="786" alt="login" src="https://github.com/user-attachments/assets/5b9a2ae2-3fd5-4683-9e6c-2be7d10643f9" />  
 - Menú principal:  
-<img width="768" height="500" alt="home" src="https://github.com/user-attachments/assets/68189f7b-7ee4-45e0-9e50-6cfb5854b61b" />
+<img width="768" height="500" alt="home" src="https://github.com/user-attachments/assets/68189f7b-7ee4-45e0-9e50-6cfb5854b61b" />  
 - Lista de to-dos:  
-<img width="768" height="500" alt="to do" src="https://github.com/user-attachments/assets/234da83d-5e24-4425-924a-1e649a41ae6f" />
+<img width="768" height="500" alt="to do" src="https://github.com/user-attachments/assets/234da83d-5e24-4425-924a-1e649a41ae6f" />  
 
 ### Sprint Retrospective
 (Se completará al finalizar el Sprint)
