@@ -1,6 +1,6 @@
  Documento de Gestión de Riesgos: Proyecto "Planificador de Estudios"
 **Asignatura:** Ingeniería del Software I (IS1) - UCM
-**Metodología:** Scrum (Sprints de 1 semana)
+**Metodología:** Scrum (Sprints de 2 semanas)
 
 ---
 
