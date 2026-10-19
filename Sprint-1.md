@@ -8,10 +8,11 @@ Estado: terminado.
 Establecer la visión general de la idea del proyecto, además de sus funcionalidad y product backlog inicial:
 * Definir las Historias de Usuario iniciales del Product Backlog y registrarlas como Issues en GitHub.
 * Configurar el tablero Kanban en GitHub Projects para gestionar el flujo de trabajo (Workflow).
-* Empezar la documentación en Github (además de las Historias de Usuario, el read.me, licencia, etc).
+* Empezar la documentación en Github (además de las Historias de Usuario, el read.me, licencia, etc).  
+No hay un Sprint backlog pues es en este primer Sprint en el que desarrollaremos las Historias de Usuario que tomaremos para realizar en los siguientes.
 
 ## Sprint Review
-* **Logros alcanzados:** Se cumplió el objetivo de planificación inicial del proyecto.
+* **Logros alcanzados:** Se cumplió el objetivo de planificación inicial del proyecto junto con la elaboración de Historias de usuario y un tablero de workflow. También se empezó a usar github para el control de versiones y la documentación.
 * **Problemas encontrados:** Al ser la primera vez que se trabaja de este modo, el ritmo inicial fue lento y no se realizó desarrollo de código en este sprint.
 
 ## Product Backlog e Historias de Usuario (Issues)
