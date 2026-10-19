@@ -59,6 +59,7 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 - Recoger feedback e impresiones para ajustar el Product Backlog.
 
 -Se completaron las historias de usuario HU01, HU20, HU21 y HU27 mientras que la HU23(apartado por asignatura) sigue en progreso, teniendo ya su pestaña dentro de la aplicación web.  
+
 **Demostración de cómo se ve el proyecto tras este Sprint**  
 - Inicio de sesión:  
 <img width="768" height="786" alt="login" src="https://github.com/user-attachments/assets/5b9a2ae2-3fd5-4683-9e6c-2be7d10643f9" />  
