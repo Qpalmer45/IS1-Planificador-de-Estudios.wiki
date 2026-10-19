@@ -1,28 +1,27 @@
-# Sprint 1: Selección de Tecnologías, Diseño y Definición del Backlog
+# Sprint 1: Diseño y Definición del Backlog. Historias de usuario.
 
-## 1. Información General del Sprint
-* **Proyecto:** IS1 - Planificador de Estudios[cite: 2].
-* **Duración:** 1 semana[cite: 2, 4].
-* **Metodología:** Scrum con tablero Kanban integrado[cite: 2, 4].
-* **Ubicación en documentación:** `docs/wiki/Sprint-1-Seleccion-de-Tecnologias-y-Diseno.md`[cite: 1].
+ **Número del sprint:** 1.
+ **Duración:** 2 semanas(18/09/26-02/10/26).
+ **Metodología:** Scrum con tablero Kanban integrado[cite: 2, 4].
+ **Ubicación en documentación:** `docs/wiki/Sprint-1-Seleccion-de-Tecnologias-y-Diseno.md`[cite: 1].
 
-## 2. Objetivo del Sprint (Sprint Goal)
+## Objetivo del Sprint (Sprint Goal)
 El objetivo del Sprint 1 fue establecer las bases metodológicas, funcionales y tecnológicas del proyecto[cite: 2, 4]:
 * Definir las 20 Historias de Usuario (HU) iniciales del Product Backlog y registrarlas como Issues en GitHub[cite: 2].
 * Configurar el tablero Kanban en GitHub Projects para gestionar el flujo de trabajo (Workflow)[cite: 2, 4].
 * Definir la arquitectura inicial y las tecnologías del proyecto[cite: 1, 2].
 
-## 3. Equipo Scrum y Roles
+## Equipo Scrum y Roles
 * **Integrantes del equipo:** Joaquín Palmer Pifarré, Antonio Bucciarelli Imbrondone, Yong Sheng Zhou Zhou, Pablo Pérez Roldán y Andrés Fernández Cordero[cite: 2].
 * **Estructura del equipo:** Equipo autoorganizado y multifuncional orientado a la entrega ágil[cite: 4].
 
-## 4. Eventos del Sprint
+## Eventos del Sprint
 * **Sprint Planning:** Identificación, redacción, estimación y priorización de las 20 Historias de Usuario iniciales del Product Backlog[cite: 2, 4].
 * **Daily Scrum:** Breves reuniones diarias de sincronización de 15 minutos para evaluar el progreso hacia el objetivo del Sprint[cite: 4].
 * **Sprint Review:** Demostración del Product Backlog completado y validación de la configuración del tablero de GitHub Projects[cite: 2, 4].
 * **Sprint Retrospective:** Análisis del desempeño del equipo, destacando la organización inicial y estableciendo políticas explicitas de trabajo[cite: 4].
 
-## 5. Product Backlog e Historias de Usuario (Issues)
+## Product Backlog e Historias de Usuario (Issues)
 Las Historias de Usuario fueron redactadas utilizando la plantilla estándar: *"Como [rol], quiero [acción], para [beneficio]"*[cite: 3, 4, 5, 6] y estructuradas según los criterios INVEST (Independientes, Negociables, Valiosas, Estimables, Pequeñas y Verificables)[cite: 3, 5].
 
 | ID Issue | Historia de Usuario | Valor / Prioridad | Estimación | Criterios de Aceptación / Estado |
