@@ -1,4 +1,4 @@
-# Sprint 1 — Selección de tecnologías y diseño inicial
+# Sprint 2 — Selección de tecnologías y diseño inicial
 
 Número del sprint: 1  
 Duración: 2 semanas  
