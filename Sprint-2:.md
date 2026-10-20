@@ -19,7 +19,7 @@ Las 5 Historias de Usuario seleccionadas y asumidas por el equipo para este Spri
 - HU01 - Gestión de asignaturas.
 - HU20 - Registro de usuario.
 - HU21 - Inicio de sesión.
-- HU23 - Apartado individual por asignatura.
+- HU23 - Apartado individual por funcionalidad.
 - HU27 - Lista de To-Dos rápida.
 
 ## Tecnologías elegidas por el equipo
