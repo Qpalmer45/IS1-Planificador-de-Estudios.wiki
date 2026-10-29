@@ -40,7 +40,7 @@ Se habilitó la tabla de estado para la gestión del flujo de trabajo, permitien
 <img width="1221" height="688" alt="asdfsdfafdas" src="https://github.com/user-attachments/assets/35c30d4c-e023-4ba5-adba-82e2171d5bc8" />
 
 ## Sprint Retrospective
-**Análisis general sobre el flujo de trabajo empleado:** se empezó a trabajar con el método Scrum, intentando aplicar las técnicas relacionadas da este. Se escogieron una serie de tareas para realizar este Sprint y se fueron realizando a lo largo de las dos semanas. Se realizaron pequeños Daily Scrum entre clases o en el desplazamiento entre facultades y se comunicaron avances por un chat grupal.
+**Análisis general sobre el flujo de trabajo empleado:** se empezó a trabajar con el método Scrum, intentando aplicar las técnicas relacionadas da este. Se escogieron una serie de tareas para realizar este Sprint y se fueron realizando a lo largo de las dos semanas. Se realizaron pequeños Daily Scrum entre clases o en el desplazamiento entre facultades y se comunicaron avances por un chat grupal.  
 **Puntos que salieron bien:** la comunicación entre nosotros, al ser un grupo reducido, fue fácil y permitió saber qué se había avanzado. 
-**Puntos que pueden mejorarse:** como se dijo en el Sprint review, al ser una nueva forma de trabajar, el flujo fue lento y a veces tedioso. Además, aunque se tenía en cuenta la duración del Sprint, se acabaron retrasando las tareas a la segunda mitad de este en lugar de un trabajo más repartido en el tiempo.
-**Cosas a recordar para futuros Sprints:** se debe gestionar mejor la realización de tareas en el tiempo del Sprint y tener en cuenta otros factores que pueden influenciarlo.
+**Puntos que pueden mejorarse:** como se dijo en el Sprint review, al ser una nueva forma de trabajar, el flujo fue lento y a veces tedioso. Además, aunque se tenía en cuenta la duración del Sprint, se acabaron retrasando las tareas a la segunda mitad de este en lugar de un trabajo más repartido en el tiempo.  
+**Cosas a recordar para futuros Sprints:** se debe gestionar mejor la realización de tareas en el tiempo del Sprint y tener en cuenta otros factores que pueden influenciarlo.  
