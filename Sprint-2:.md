@@ -69,14 +69,17 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 
 ### Sprint Retrospective
 
- Puesta en marcha y superación del arranque: A pesar de las dudas y dificultades iniciales sobre cómo organizar el trabajo en equipo, se logró romper la inercia inicial y poner en marcha el proyecto. 
- Adquisición de conocimientos básicos: El equipo comenzó a adquirir aprendizaje sobre nuevos lenguajes de programación y sobre la metodología de organización y documentación de sprints.   
- Conexión de componentes: Se logró completar la integración funcional entre las capas de front-end y back-end. 
+**Puntos que salieron bien**  
+-Puesta en marcha y superación del arranque: A pesar de las dudas y dificultades iniciales sobre cómo organizar el trabajo en equipo, se logró romper la inercia inicial y poner en marcha el proyecto.  
+-Adquisición de conocimientos básicos: El equipo comenzó a adquirir aprendizaje sobre nuevos lenguajes de programación y sobre la metodología de organización y documentación de sprints.   
+-Conexión de componentes: Se logró completar la integración funcional entre las capas de front-end y back-end.  
 
+**Problemas encontrados**  
 -Dificultades con la Inteligencia Artificial: Hubo falta de experiencia previa trabajando con herramientas de IA, lo que derivó en problemas para entender y controlar el código generado por estas.   
 -Cálculo de tiempos erróneo: Faltó criterio para juzgar el tiempo real que requería cada historia de usuario, derivando en una sobreestimación de la capacidad de trabajo que tenía el equipo.   
-  Deficiencias en la coordinación: La falta de coordinación y comunicación fluida entre los miembros del equipo dificultó el avance conjunto.   
+-Deficiencias en la coordinación: La falta de coordinación y comunicación fluida entre los miembros del equipo dificultó el avance conjunto.   
 
- Ajuste de la planificación: Evitar la sobreambición y ajustar las estimaciones a la capacidad real del equipo en cada sprint.  
- Cohesión de grupo: Fomentar el trabajo en equipo y mejorar la comunicación continua entre los integrantes.   
- Dominio técnico e IA: Incrementar la familiarización con los nuevos lenguajes de programación y mejorar la comprensión crítica del código generado por IA antes de integrarlo.   
+**A tener en cuenta para futuros Sprints**  
+-Ajuste de la planificación: Evitar la sobreambición y ajustar las estimaciones a la capacidad real del equipo en cada sprint.  
+-Cohesión de grupo: Fomentar el trabajo en equipo y mejorar la comunicación continua entre los integrantes.   
+-Dominio técnico e IA: Incrementar la familiarización con los nuevos lenguajes de programación y mejorar la comprensión crítica del código generado por IA antes de integrarlo.   
