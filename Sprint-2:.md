@@ -76,8 +76,8 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
  Adquisición de conocimientos básicos: El equipo comenzó a adquirir aprendizaje sobre nuevos lenguajes de programación y sobre la metodología de organización y documentación de sprints.   
  Conexión de componentes: Se logró completar la integración funcional entre las capas de front-end y back-end. 
 
-  Dificultades con la Inteligencia Artificial: Hubo falta de experiencia previa trabajando con herramientas de IA, lo que derivó en problemas para entender y controlar el código generado por estas.   
-  Cálculo de tiempos erróneo: Faltó criterio para juzgar el tiempo real que requería cada historia de usuario, derivando en una sobreestimación de la capacidad de trabajo que tenía el equipo.   
+-Dificultades con la Inteligencia Artificial: Hubo falta de experiencia previa trabajando con herramientas de IA, lo que derivó en problemas para entender y controlar el código generado por estas.   
+-Cálculo de tiempos erróneo: Faltó criterio para juzgar el tiempo real que requería cada historia de usuario, derivando en una sobreestimación de la capacidad de trabajo que tenía el equipo.   
   Deficiencias en la coordinación: La falta de coordinación y comunicación fluida entre los miembros del equipo dificultó el avance conjunto.   
 
  Ajuste de la planificación: Evitar la sobreambición y ajustar las estimaciones a la capacidad real del equipo en cada sprint.  
