@@ -71,10 +71,18 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 <img width="768" height="500" alt="to do" src="https://github.com/user-attachments/assets/234da83d-5e24-4425-924a-1e649a41ae6f" />  
 
 ### Sprint Retrospective
-(Se completará al finalizar el Sprint)
-- Registrar qué funcionó bien en cuanto a personas, relaciones, procesos y herramientas.
-- Registrar qué no funcionó o qué dificultades aparecieron.
-- Definir de 1 a 3 acciones concretas de mejora a implementar en el Sprint 2.
+
+ Puesta en marcha y superación del arranque: A pesar de las dudas y dificultades iniciales sobre cómo organizar el trabajo en equipo, se logró romper la inercia inicial y poner en marcha el proyecto. 
+ Adquisición de conocimientos básicos: El equipo comenzó a adquirir aprendizaje sobre nuevos lenguajes de programación y sobre la metodología de organización y documentación de sprints.   
+ Conexión de componentes: Se logró completar la integración funcional entre las capas de front-end y back-end. 
+
+  Dificultades con la Inteligencia Artificial: Hubo falta de experiencia previa trabajando con herramientas de IA, lo que derivó en problemas para entender y controlar el código generado por estas.   
+  Cálculo de tiempos erróneo: Faltó criterio para juzgar el tiempo real que requería cada historia de usuario, derivando en una sobreestimación de la capacidad de trabajo que tenía el equipo.   
+  Deficiencias en la coordinación: La falta de coordinación y comunicación fluida entre los miembros del equipo dificultó el avance conjunto.   
+
+ Ajuste de la planificación: Evitar la sobreambición y ajustar las estimaciones a la capacidad real del equipo en cada sprint.  
+ Cohesión de grupo: Fomentar el trabajo en equipo y mejorar la comunicación continua entre los integrantes.   
+ Dominio técnico e IA: Incrementar la familiarización con los nuevos lenguajes de programación y mejorar la comprensión crítica del código generado por IA antes de integrarlo.   
 
 ## Estado y siguiente sprint
 - Documentado: Objetivo, alcance, pila tecnológica, historias seleccionadas y criterios de ejecución.
