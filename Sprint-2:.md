@@ -80,8 +80,3 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
  Ajuste de la planificación: Evitar la sobreambición y ajustar las estimaciones a la capacidad real del equipo en cada sprint.  
  Cohesión de grupo: Fomentar el trabajo en equipo y mejorar la comunicación continua entre los integrantes.   
  Dominio técnico e IA: Incrementar la familiarización con los nuevos lenguajes de programación y mejorar la comprensión crítica del código generado por IA antes de integrarlo.   
-
-## Estado y siguiente sprint
-- Documentado: Objetivo, alcance, pila tecnológica, historias seleccionadas y criterios de ejecución.
-- Por verificar: Decisiones finales del equipo, pruebas de software, evidencias de reuniones y actas definitivas.
-- Siguiente paso propuesto: Finalizar la implementación de la estructura base y conectar las primeras vistas con la API en Flask.
