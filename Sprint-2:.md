@@ -53,12 +53,9 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 - Seguimiento: Inspección diaria en los Daily Scrums de 15 minutos mediante el seguimiento de las tarjetas en el tablero de GitHub Projects.
 
 ### Sprint Review
-(Se completará al finalizar el Sprint)
-- Mostrar comparación de tecnologías, decisión aprobada y diseños/desarrollos de las funcionalidades.
-- Demostración del incremento funcional desarrollado.
-- Recoger feedback e impresiones para ajustar el Product Backlog.
-
--Se completaron las historias de usuario HU01, HU20, HU21 y HU27 mientras que la HU23(apartado por asignatura) sigue en progreso, teniendo ya su pestaña dentro de la aplicación web.  
+* **Logros alcanzados:**Se completaron las historias de usuario HU20, HU21 y HU27 mientras que la HU23(apartado por asignatura) y la HU01(gestión de asignaturas) sigue en progreso, teniendo ya su pestaña dentro de la aplicación web. 
+* **Problemas encontrados:** se han elegido tecnologías y la dinámica de frontend y backend con las que no tenía experiencia ningún participante del grupo, por lo que el desarrollo inicial de la aplicación junto con su servidor y base de datos fue costoso y acabó necesitando la ayuda de la inteligencia artificial generativa.
+* **Próximos pasos:** se quieren seguir implementando más funcionalidad en forma de historias de usuario y refinar el código ya hecho una vez se tenga mayor entendimiento de este.
 
 **Demostración de cómo se ve el proyecto tras este Sprint**  
 - Inicio de sesión:  
