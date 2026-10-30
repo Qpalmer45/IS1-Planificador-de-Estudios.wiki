@@ -2,7 +2,7 @@
 
 Número del sprint: 2  
 Duración: 2 semanas (02/10/2026 - 20/10/2026)  
-Estado: En curso  
+Estado: Finalizado  
 
 ## Objetivo del sprint (Sprint Goal)
 Seleccionar la pila tecnológica de la aplicación e implementar/diseñar la estructura base y las funcionalidades de registro, inicio de sesión, lista de To-Dos, gestión de asignaturas y apartado individual por asignatura. 
