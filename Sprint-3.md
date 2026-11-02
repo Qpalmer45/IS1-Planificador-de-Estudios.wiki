@@ -15,11 +15,10 @@ Codificar pruebas unitarias para el código ya hecho en anteriores Sprints y est
 ### Sprint Backlog propuesto
 Las 2 Historias de Usuario seleccionadas y asumidas por el equipo para este Sprint son:
 - HU01 - Gestión de asignaturas.
-- HU23 - Apartado individual por funcionalidad.
+- HU23 - Apartado individual por funcionalidad.  
 Además, fuera de las historias de usuario, la creación de pruebas unitarias tanto para el frontend como para el backend.
 
 ### Evidencias técnicas disponibles
-
 - `app.py`: código del backend realizado en python usando Flask para servidores.
 - `tests/test_app.py`: batería provisional de pruebas para el backend usando unitest.
 - `tests/app.test.js`:
