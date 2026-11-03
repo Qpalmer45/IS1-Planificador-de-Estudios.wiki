@@ -40,4 +40,12 @@ Durante este Sprint se han implementado las historias de usuario HU01 y HU23 sob
 <img width="768" height="750" alt="as" src="https://github.com/user-attachments/assets/040c12ab-e831-4f7c-bf61-3399a3f7cd39" />
 
 ## Sprint Retrospective 
-A completar después de que termine el Sprint.
+**Puntos que salieron bien**  
+
+
+**Problemas encontrados**  
+  
+
+**A tener en cuenta para futuros Sprints**  
+
+
