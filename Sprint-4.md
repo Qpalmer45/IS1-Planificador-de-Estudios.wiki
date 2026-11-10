@@ -11,8 +11,10 @@ Continuar añadiendo funcionalidades a la aplicación, en concreto en relación 
 
 ### Sprint Backlog propuesto
 Se han seleccionado las siguientes historias de usuario para desarrollarse en este Sprint:
+ - HU04 - Gestión de tareas y entregas.
  - HU05 - Creación de un horario de clases.
- - HU13 - Horas deseadas por asignatura.
+ - HU07 - Calendario semanal.
+ - HU12 - Dificultad y prioridad de asignaturas.
  - HU19 - Recordatorios.
  - HU26 - Gestión del temario por asignatura.
 
