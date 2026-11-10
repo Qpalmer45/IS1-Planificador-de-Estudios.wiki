@@ -1,4 +1,4 @@
-# Evaluación INVEST de las historias de usuario (HU01–HU29)
+# Evaluación INVEST de las historias de usuario
 
 **Proyecto:** IS1 – Planificador de Estudios (UCM)  
 **Fecha de revisión:** 6 de noviembre de 2026  
