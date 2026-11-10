@@ -4,7 +4,7 @@ Duración: 2 semanas (03/11/2026 - 17/11/2026)
 Estado: En curso  
 
 ## Objetivo del sprint (Sprint Goal)
-
+Continuar añadiendo funcionalidades a la aplicación, en concreto en relación a la creación de un horario semanal y un calendario. También completar el apartado de gestión de asignaturas con la gestión individual de cada una de ellas dentro de su pestaña personal.
 
 ## Sprint Plannning
 
