@@ -14,7 +14,6 @@ Se han seleccionado las siguientes historias de usuario para desarrollarse en es
  - HU05 - Creación de un horario de clases.
  - HU13 - Horas deseadas por asignatura.
  - HU19 - Recordatorios.
- - HU25 - Asignaturas estudiadas semanalmente.
  - HU26 - Gestión del temario por asignatura.
 
 
