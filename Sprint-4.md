@@ -10,9 +10,16 @@ Continuar añadiendo funcionalidades a la aplicación, en concreto en relación 
 
 
 ### Sprint Backlog propuesto
+Se han seleccionado las siguientes historias de usuario para desarrollarse en este Sprint:
+ - HU05 - Creación de un horario de clases.
+ - HU13 - Horas deseadas por asignatura.
+ - HU19 - Recordatorios.
+ - HU25 - Asignaturas estudiadas semanalmente.
+ - HU26 - Gestión del temario por asignatura.
 
 
 ## Sprint Review
-
+A completar cuando termine el Sprint.
 
 ## Sprint Retrospective 
+A completar cuando termine el Sprint.
