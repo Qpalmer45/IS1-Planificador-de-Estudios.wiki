@@ -61,5 +61,4 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 
 **A tener en cuenta para futuros Sprints**
 - **Definir responsables claros desde el Sprint Planning:** Asignar desde el primer día paquetes de trabajo desacoplados con hitos intermedios a mitad de sprint para detectar retrasos a tiempo y lograr completar el 100 % del Sprint Backlog.
-- **Estandarizar el flujo de trabajo en GitHub:** Mantener ramas pequeñas por historia de usuario, sincronizar `main` con frecuencia y realizar revisiones rápidas mediante Pull Requests.
 - **Priorizar el calendario semanal y el motor de planificación:** Centrar los esfuerzos del próximo sprint en completar el calendario semanal (HU07) y las dependencias necesarias para el generador automático de planes de estudio (HU06).
