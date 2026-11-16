@@ -9,9 +9,10 @@ Continuar añadiendo funcionalidades a la aplicación, en concreto en relación 
 
 ## Alcance
 - Desarrollar la gestión de tareas y entregas asociadas a asignaturas, incluyendo fecha límite y tiempo estimado (HU04).
-- Implementar la asignación de nivel de dificultad y prioridad para personalizar la futura distribución del estudio (HU12)
+- Implementar la asignación de nivel de dificultad y prioridad para personalizar la futura distribución del estudio (HU12).
+- Incorporar el sistema de recordatorios de próximos eventos, entregas y exámenes en el panel principal (HU19).
 - Desarrollar la gestión del temario pendiente dentro del apartado individual de cada asignatura (HU26).
-- Iniciar el diseño e implementación del horario de clases (HU05) y la vista de calendario semanal (HU07).
+- Diseñar e implementar el horario de clases (HU05)[cite: 26] e iniciar el desarrollo de la vista de calendario semanal (HU07).
 
 ## Sprint Backlog (Historias de Usuario del Sprint)
 Se han seleccionado las siguientes 6 Historias de Usuario para desarrollarse en este Sprint:
@@ -34,32 +35,31 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 ### Sprint Planning
 - **Sprint Goal:** Completar la gestión académica individual dentro de cada asignatura (tareas, entregas, temario, recordatorios, dificultad y prioridad) e incorporar la creación de horario de clases y calendario semanal.
 - **Sprint Backlog completo:** HU04, HU05, HU07, HU12, HU19 y HU26.
-- **Plan de ejecución:** El equipo divide el trabajo entre las funcionalidades internas del apartado de asignaturas (HU04, HU12, HU19, HU26) y el bloque de planificación temporal (HU05 y HU07), organizando las tareas en el tablero Kanban de GitHub Projects y desarrollando tanto la capa de servidor (Flask/SQLite) como la interfaz (HTML/CSS/JS) y sus pruebas unitarias.
+- **Plan de ejecución:** El equipo divide el trabajo entre las funcionalidades internas del apartado de asignaturas (HU04, HU12, HU19, HU26) y el bloque de planificación temporal (HU05 y HU07), desarrollando tanto la capa de servidor (Flask/SQLite) como la interfaz (HTML/CSS/JS) y sus pruebas unitarias.
 - **Seguimiento:** Revisión periódica del avance y resolución de bloqueos mediante reuniones de seguimiento del equipo y actualización del estado de las tarjetas en GitHub Projects.
 
 ### Sprint Review
-- **Logros alcanzados:** Se logró avanzar de forma sólida e implementar satisfactoriamente las historias centradas en la gestión académica y personalización:
+- **Logros alcanzados:** Se logró avanzar de forma sólida e implementar satisfactoriamente tanto las historias centradas en la gestión académica y personalización como la gestión del horario de clases:
   - **HU04 (Gestión de tareas y entregas):** Implementada con creación, edición, borrado, tiempo estimado y validación de fechas límite (incluyendo la corrección de la incidencia #48 para impedir fechas anteriores al día actual).
+  - **HU05 (Creación de un horario de clases):** Implementada correctamente en base de datos, backend, interfaz y pruebas unitarias, permitiendo registrar, editar y eliminar las franjas horarias de clases por día sin solapamientos.
   - **HU12 (Dificultad y prioridad de asignaturas):** Implementada en base de datos, API, interfaz de usuario y pruebas unitarias, permitiendo configurar la dificultad y prioridad de asignaturas y tareas.
   - **HU19 (Recordatorios):** Implementada con visualización de próximos eventos y entregas en el panel principal de la aplicación.
   - **HU26 (Gestión del temario por asignatura):** Implementada dentro del espacio individual de cada materia, permitiendo añadir, editar y eliminar temas pendientes.
-- **Historias pendientes / no completadas:** Quedaron pendientes de implementación **HU05 (Creación de un horario de clases)** y **HU07 (Calendario semanal)**, manteniéndose la pestaña de *Horario y Calendario* marcada como «Próximamente» en la interfaz hasta su desarrollo completo.
-- **Problemas encontrados:** Surgieron dificultades en la organización interna del proyecto, la sincronización del trabajo entre los integrantes y la coordinación de ramas en el repositorio, lo que redujo el tiempo efectivo disponible para abordar el módulo de horario y calendario semanal.
-- **Próximos pasos:** Retomar en el siguiente Sprint las historias pendientes del bloque horario (**HU05** y **HU07**), conectarlas con la disponibilidad semanal (**HU02**) y el registro de exámenes (**HU03**), y preparar el terreno para el motor de generación automática del plan de estudio (**HU06**).
+- **Historias pendientes / no completadas:** Quedó únicamente pendiente de implementación **HU07 (Calendario semanal)**, debido a que el ajuste de última hora para priorizar y cerrar correctamente el horario de clases consumió el margen restante del sprint.
+- **Problemas encontrados:** Surgieron dificultades en la organización interna del proyecto, lo que redujo el tiempo efectivo disponible para completar la vista de calendario semanal tras finalizar el horario.
+- **Próximos pasos:** Retomar en el siguiente Sprint la historia pendiente **HU07 (Calendario semanal)**, conectarla con el horario de clases ya implementado (**HU05**), la disponibilidad semanal (**HU02**) y el registro de exámenes (**HU03**), y preparar el terreno para el motor de generación automática del plan de estudio (**HU06**).
 
 ### Sprint Retrospective
 
 **Puntos que salieron bien**
-- **Consolidación del núcleo académico:** Se completó con éxito todo el bloque funcional asociado a las asignaturas individuales (temario, tareas con entregas, recordatorios, dificultad y prioridad), dotando a la aplicación de utilidad real para organizar cada materia.
+- **Consolidación del núcleo académico y del horario:** Se completó con éxito todo el bloque funcional asociado a las asignaturas individuales (temario, tareas con entregas, recordatorios, dificultad y prioridad) junto con la creación del horario de clases, dotando a la aplicación de una base sólida para la organización semanal.
 - **Mayor madurez técnica y calidad del código:** A diferencia de sprints anteriores, el equipo integró migraciones seguras en SQLite, validaciones robustas en el backend y una batería de pruebas unitarias para respaldar cada nueva funcionalidad.
 - **Uso más efectivo de herramientas de apoyo:** Se mejoró la capacidad para guiar y revisar el código generado con asistencia de IA, integrándolo de forma más limpia en la arquitectura existente.
 
 **Problemas encontrados**
-- **Organización interna del proyecto:** Faltó una división más clara y temprana de responsabilidades entre los módulos independientes (gestión por asignatura frente a calendario/horario), provocando cuellos de botella en la recta final del sprint.
-- **Gestión de flujo en Git y sincronización:** Hubo momentos de desfase entre ramas locales y el repositorio remoto que obligaron a dedicar tiempo extra a reorganizar cambios antes de integrarlos.
-- **Dependencia entre bloques funcionales:** El módulo de calendario semanal y horario requería una estructura previa más definida, lo que retrasó su arranque frente al resto de historias.
+- **Dependencia entre bloques funcionales:** El módulo de calendario semanal requería tener cerrada previamente la estructura del horario de clases, lo que retrasó su arranque frente al resto de historias.
 
 **A tener en cuenta para futuros Sprints**
-- **Definir responsables claros desde el Sprint Planning:** Asignar desde el primer día paquetes de trabajo desacoplados con hitos intermedios a mitad de sprint para detectar retrasos a tiempo.
+- **Definir responsables claros desde el Sprint Planning:** Asignar desde el primer día paquetes de trabajo desacoplados con hitos intermedios a mitad de sprint para detectar retrasos a tiempo y lograr completar el 100 % del Sprint Backlog.
 - **Estandarizar el flujo de trabajo en GitHub:** Mantener ramas pequeñas por historia de usuario, sincronizar `main` con frecuencia y realizar revisiones rápidas mediante Pull Requests.
-- **Priorizar el bloque de planificación temporal:** Centrar los esfuerzos del próximo sprint en completar el horario de clases (HU05), el calendario semanal (HU07) y las dependencias necesarias para el generador automático (HU06).
+- **Priorizar el calendario semanal y el motor de planificación:** Centrar los esfuerzos del próximo sprint en completar el calendario semanal (HU07) y las dependencias necesarias para el generador automático de planes de estudio (HU06).
