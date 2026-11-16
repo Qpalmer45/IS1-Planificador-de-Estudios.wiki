@@ -12,7 +12,7 @@ Continuar añadiendo funcionalidades a la aplicación, en concreto en relación 
 - Implementar la asignación de nivel de dificultad y prioridad para personalizar la futura distribución del estudio (HU12).
 - Incorporar el sistema de recordatorios de próximos eventos, entregas y exámenes en el panel principal (HU19).
 - Desarrollar la gestión del temario pendiente dentro del apartado individual de cada asignatura (HU26).
-- Diseñar e implementar el horario de clases (HU05)[cite: 26] e iniciar el desarrollo de la vista de calendario semanal (HU07).
+- Diseñar e implementar el horario de clases (HU05) e iniciar el desarrollo de la vista de calendario semanal (HU07).
 
 ## Sprint Backlog (Historias de Usuario del Sprint)
 Se han seleccionado las siguientes 6 Historias de Usuario para desarrollarse en este Sprint:
