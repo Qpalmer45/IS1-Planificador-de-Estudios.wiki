@@ -1,61 +1,78 @@
 # Evaluación INVEST de las historias de usuario
 
 **Proyecto:** IS1 – Planificador de Estudios (UCM)  
-**Fecha de revisión:** 6 de noviembre de 2026  
-**Fuente:** issues del repositorio y apuntes de Scrum y estimación ágil de la asignatura.  
-**Alcance:** calidad de redacción y refinamiento de historias, no ejecución de pruebas ni verificación de funcionalidades implementadas.
+**Fecha de revisión:** 24 de noviembre de 2026  
+**Fuente:** Product Backlog refinado (`HU01`–`HU48`), issues del repositorio y criterios ágiles de la asignatura.  
+**Alcance:** Calidad de redacción, independencia, tamaño, estimabilidad y verificabilidad de las historias del backlog tras su refinamiento y consolidación.
 
 ## 1. Criterios y significado
 
-- **I – Independiente:** historia desplegable o desarrollable de forma incremental, con dependencias explícitas cuando existan.
-- **N – Negociable:** la solución técnica y los detalles no esenciales pueden acordarse durante el refinamiento.
-- **V – Valiosa:** el beneficio para el usuario queda explícito.
-- **E – Estimable:** hay alcance suficiente para estimar el esfuerzo, reconociendo incertidumbres.
-- **S – Small (pequeña):** se puede completar en un sprint; dividir cuando agrupe demasiado trabajo.
-- **T – Testable:** los criterios de aceptación permiten diseñar verificaciones reproducibles.
+- **I – Independiente:** Historia desarrollable y desplegable de forma incremental sin bloqueos circulares. Las extensiones sobre entidades base (por ejemplo, filtros sobre listas ya creadas) se admiten como incrementos verticales siempre que no dependan mutuamente entre sí.
+- **N – Negociable:** Describe el objetivo funcional para el usuario sin imponer detalles rígidos de interfaz o implementación interna.
+- **V – Valiosa:** Aporta un beneficio claro y observable al usuario final.
+- **E – Estimable:** Tiene alcance acotado suficiente para estimar el esfuerzo en equipo, señalando incertidumbres técnicas cuando existen (como OCR o integración SMTP).
+- **S – Small (pequeña):** Puede completarse dentro de un sprint; las historias demasiado amplias o duplicadas se dividen o absorben.
+- **T – Testable:** Dispone de criterios de aceptación concretos y observables (casos válidos, inválidos, límites, estados vacíos y aislamiento entre usuarios).
 
-**Convención:** ✅ evidencia suficiente en la redacción; △ cumplimiento condicionado a aclaración/refinamiento. Un criterio marcado △ **no debe presentarse como ya cumplido**. Todas las HU pueden refinarse hasta cumplir INVEST; ello no significa que ahora sean independientes ni que su código esté probado.
+**Convención:** `✅` criterio cumplido tras el refinamiento; `△` cumplimiento condicionado a una dependencia secuencial o a subdivisión previa antes de comprometer en sprint; `—` historia absorbida documentalmente en otra historia contenedora.
 
-## 2. Revisión individual
+## 2. Revisión individual del Product Backlog (`HU01`–`HU48`)
 
-| HU / issue | I | N | V | E | S | T | Observación y ajuste recomendado |
+| HU / Issue | I | N | V | E | S | T | Estado y observación clave |
 |---|---|---|---|---|---|---|---|
-| [HU01 Asignaturas](../issues/1) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Añadir casos de nombre vacío/duplicado y reglas para borrar asignaturas con datos asociados. |
-| [HU02 Disponibilidad](../issues/2) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Definir franjas inválidas, solapadas y límites horarios; separar introducción de franjas del consumo por el motor. |
-| [HU03 Exámenes](../issues/3) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Definir rangos de importancia, fechas pasadas y pertenencia de la asignatura. |
-| [HU04 Tareas y entregas](../issues/4) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Delimitar tareas con fecha límite frente a To-Dos simples (HU27); validar duración y fechas. |
-| [HU05 Horario de clases](../issues/5) | △ | ✅ | ✅ | ✅ | ✅ | △ | Explicitar cómo se combina con HU02; test de conflicto entre clase y franja disponible. |
-| [HU06 Generación automática](../issues/6) | △ | ✅ | ✅ | △ | △ | △ | Dependencias HU02–HU05 y criterios algorítmicos; dividir en versión mínima y mejoras, definir regla ante falta de horas y criterios deterministas. |
-| [HU07 Calendario semanal](../issues/7) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Incluir hora de inicio y fin como criterios de aceptación (ver HU09), vistas vacías y orden cronológico. |
-| [HU08 Priorización automática](../issues/8) | △ | ✅ | ✅ | △ | △ | △ | Se solapa con HU06: precisar regla de prioridad y ejemplos verificables; tratar como refinamiento del generador. |
-| [HU09 Horas de las sesiones](../issues/9) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | Redundancia con HU07; preferible integrarla como criterio de aceptación de HU07 y conservar enlace histórico. |
-| [HU10 Edición manual](../issues/10) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Definir rechazo o aviso ante solapamiento, límites de disponibilidad y persistencia. |
-| [HU11 Descansos](../issues/11) | △ | ✅ | ✅ | ✅ | ✅ | △ | Distinguir configuración del descanso (HU11) del algoritmo que lo aplica (HU06); casos 0, máximo y falta de espacio. |
-| [HU12 Dificultad/prioridad](../issues/12) | △ | ✅ | ✅ | ✅ | ✅ | △ | Distinguir dificultad de prioridad; definir escala y efecto esperado sin duplicar HU08. |
-| [HU13 Horas por asignatura](../issues/13) | △ | ✅ | ✅ | ✅ | ✅ | △ | Distinguir guardar preferencias de aplicar el motor; aceptar 0 o prohibirlo explícitamente; sobreasignación. |
-| [HU14 Sesiones completadas](../issues/14) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Definir transición de estados y persistencia, y efecto sobre estadísticas. |
-| [HU15 Replanificación](../issues/15) | △ | ✅ | ✅ | △ | △ | △ | Depende de HU06 y HU14; definir horizonte, orden de asignación y comportamiento cuando no hay huecos. |
-| [HU16 Perfil de aprendizaje](../issues/16) | △ | ✅ | ✅ | △ | △ | △ | Preferencias demasiado generales; delimitar campos, validación y relación con HU11 y HU06. |
-| [HU17 Importación por imagen](../issues/17) | ✅ | ✅ | ✅ | △ | △ | △ | OCR/interpretación inciertos; separar carga, extracción propuesta, validación manual y guardado; test con imagen ilegible. |
-| [HU18 Estadísticas](../issues/18) | △ | ✅ | ✅ | △ | △ | △ | Genérica y solapada con HU22, HU24 y HU25; diseñar un único dashboard y especificar indicadores. |
-| [HU19 Recordatorios](../issues/19) | ✅ | ✅ | ✅ | △ | △ | △ | Definir canal, antelación, zona horaria, duplicados y permisos; quizá primera iteración solo recordatorios internos. |
-| [HU20 Registro](../issues/20) | ✅ | ✅ | ✅ | ✅ | ✅ | △ | Precisar email duplicado/inválido, longitud de contraseña, almacenamiento seguro y respuestas de error. |
-| [HU21 Inicio de sesión](../issues/22) | △ | ✅ | ✅ | ✅ | ✅ | △ | Depende de que exista cuenta (HU20); añadir cierre de sesión, sesión expirada y protección de datos privados. |
-| [HU22 Horas semanales](../issues/23) | △ | ✅ | ✅ | ✅ | ✅ | △ | Métrica de HU18; precisar semana, sesiones computables, redondeo y períodos vacíos. |
-| [HU23 Apartado por asignatura](../issues/24) | △ | ✅ | ✅ | ✅ | ✅ | △ | Depende de HU01; concretar contenidos y prueba de aislamiento entre asignaturas. |
-| [HU24 Sesiones completadas/saltadas](../issues/25) | △ | ✅ | ✅ | ✅ | ✅ | △ | Métrica de HU18; definir «saltada», sesiones futuras y cambio de estado. |
-| [HU25 Asignaturas estudiadas](../issues/26) | △ | ✅ | ✅ | ✅ | ✅ | △ | Métrica de HU18; añadir deduplicación, calendario semanal y sesiones eliminadas. |
-| [HU26 Temario por asignatura](../issues/27) | △ | ✅ | ✅ | ✅ | ✅ | △ | Depende de HU01; definir progreso por tema y operaciones sobre asignatura eliminada. |
-| [HU27 Lista de To-Dos](../issues/29) | ✅ | ✅ | ✅ | ✅ | △ | △ | Contiene alta/edición/borrado/estado en una HU; cabe solo si el equipo confirma esfuerzo; añadir aislamiento por usuario y errores, distinto de HU04. |
-| [HU28 Filtrar To-Dos](../issues/36) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | Requiere HU27 y autenticación; criterios adecuados, fijar si filtra backend o frontend. Propuesta, no implementada. |
-| [HU29 Buscar To-Dos](../issues/37) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | Requiere HU27 y autenticación; criterios adecuados, definir coincidencia parcial y espacios. Propuesta, no implementada. |
+| [HU01 Asignaturas](../issues/1) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Entidad raíz autocontenida; criterios CRUD y aislamiento por usuario verificados. |
+| [HU02 Disponibilidad semanal](../issues/2) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Refinada para configurar franjas horarias por día de la semana con validación de solapamientos y aislamiento. |
+| [HU03 Registro de exámenes](../issues/3) | — | — | — | — | — | — | **Absorbida en HU04.** Consolidada para evitar duplicidad de entidades y reglas de importancia manual. |
+| [HU04 Tareas, entregas y exámenes](../issues/4) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Delimitada frente a To-Dos rápidos (`HU27`); incluye validación de fechas (`#48`) y vinculación opcional/obligatoria según tipo. |
+| [HU05 Horario de clases](../issues/5) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Registro autónomo de clases semanales y días no lectivos con control de solapamientos. |
+| [HU06 Generación automática](../issues/6) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Motor semanal de 7 días con reglas deterministas de reparto, bloqueos puntuales y control de déficit. |
+| [HU07 Calendario semanal](../issues/7) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Vista semanal cronológica que absorbe `HU09` e incluye estado vacío y resumen en *Inicio*. |
+| [HU08 Priorización automática](../issues/8) | — | — | — | — | — | — | **Absorbida en HU06.** Regla interna de ordenación consolidada dentro del motor de planificación. |
+| [HU09 Horas de las sesiones](../issues/9) | — | — | — | — | — | — | **Absorbida en HU07.** Integrada como criterio de aceptación (`CA02`) de las tarjetas del calendario semanal. |
+| [HU10 Edición manual de sesiones](../issues/10) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Requiere incorporar persistencia individual de sesiones en SQLite; criterios de conflicto y aislamiento definidos. |
+| [HU11 Descansos entre sesiones](../issues/11) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada como configuración de pausa (`0` o entero positivo) consumida por el motor `HU06`. |
+| [HU12 Dificultad y prioridad](../issues/12) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Acotada a niveles de dificultad y prioridad en asignaturas (`HU01`), sin conflicto con actividades de `HU04`. |
+| [HU13 Horas deseadas por asignatura](../issues/13) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Objetivo semanal en minutos (`0`–`10080`, con `0` como reparto automático) validado por usuario. |
+| [HU14 Sesiones completadas](../issues/14) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Introduce tabla persistente de sesiones en SQLite con estados `pendiente`, `completada` y `no_realizada`. |
+| [HU15 Replanificación pendiente](../issues/15) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Depende secuencialmente de `HU14`; acotada a sesiones vencidas no realizadas y control de déficit. |
+| [HU16 Perfil de aprendizaje](../issues/16) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Refinada a duración preferida de sesión y franja de concentración, separada del descanso (`HU11`) y del avatar. |
+| [HU17 Importación por imagen](../issues/17) | ✅ | ✅ | ✅ | △ | ✅ | ✅ | **Propuesta.** Incertidumbre técnica acotada mediante flujo asistido de revisión manual previa al guardado en `HU05`. |
+| [HU18 Estadísticas de estudio](../issues/18) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Consolida `HU22`, `HU24` y `HU25` en un único panel semanal apoyado en los estados de `HU14`. |
+| [HU19 Recordatorios](../issues/19) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Avisos internos en *Inicio* para actividades próximas (`HU04`) con margen configurable (`0`–`365` días). |
+| [HU20 Registro de usuario](../issues/20) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Alta de cuentas con validación de correo único, hash seguro de contraseña y aislamiento de datos. |
+| [HU21 Inicio de sesión](../issues/22) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Autenticación, cierre de sesión y protección de rutas y APIs privadas por cuenta. |
+| [HU22 Horas semanales](../issues/23) | — | — | — | — | — | — | **Absorbida en HU18.** Indicador semanal de tiempo completado integrado en el panel de estadísticas. |
+| [HU23 Apartado por asignatura](../issues/24) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Vista individual filtrada por materia que agrupa parámetros, temario y actividades propias. |
+| [HU24 Seguimiento de sesiones](../issues/25) | — | — | — | — | — | — | **Absorbida en HU18.** Recuento de sesiones `completadas` frente a `no_realizada` integrado en `HU18`. |
+| [HU25 Asignaturas estudiadas](../issues/26) | — | — | — | — | — | — | **Absorbida en HU18.** Indicador semanal de materias distintas estudiadas integrado en `HU18`. |
+| [HU26 Temario por asignatura](../issues/27) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** CRUD de temas por asignatura propia con cambio reversible entre `pendiente` y `estudiado`. |
+| [HU27 Lista de To-Dos](../issues/29) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Notas rápidas sin fecha límite, diferenciadas de `HU04` y verificadas con validaciones de API (`#34`, `#35`). |
+| [HU28 Filtrar To-Dos por estado](../issues/36) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Extensión incremental sobre `HU27` para filtrar todas, pendientes o completadas sin alterar SQLite. |
+| [HU29 Buscar To-Dos por título](../issues/37) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Extensión incremental sobre `HU27` independiente de `HU28`; búsqueda parcial insensible a mayúsculas. |
+| [HU30 Navegación por teclado](../issues/38) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Mejora transversal de accesibilidad acotada al orden de tabulación, foco visible y gestión en modales. |
+| [HU31 Lectores de pantalla](../issues/39) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Etiquetas asociadas, jerarquía semántica y anuncios de estado en vistas principales. |
+| [HU32 Modo de alto contraste](../issues/40) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Selector persistente con ratios WCAG AA y coexistencia explícita con `HU40`. |
+| [HU33 Texto ampliado](../issues/41) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Adaptación responsiva comprobable al 200 % de zoom sin solapamientos ni recortes. |
+| [HU34 Movimiento reducido](../issues/42) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Soporte CSS para `prefers-reduced-motion: reduce` sin afectar funcionalidad. |
+| [HU35 Errores accesibles](../issues/43) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Mensajes claros vinculados a campos (`aria-describedby`) conservando datos válidos introducidos. |
+| [HU36 Exportación a ICS](../issues/44) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Exportación unidireccional `.ics` del plan vigente con zona horaria consistente y aislamiento por cuenta. |
+| [HU37 Exportación de datos](../issues/45) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Descarga JSON estructurada de los registros académicos propios excluyendo credenciales. |
+| [HU38 Deshacer borrado To-Do](../issues/46) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Extensión sobre `HU27` con ventana temporal de restauración (`≥ 10 s`) y control de propiedad. |
+| [HU39 Aviso de cambios sin guardar](../issues/47) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Diálogo de confirmación ante salida con cambios pendientes en formularios de `HU01`, `HU04` y `HU05`. |
+| [HU40 Modo claro y oscuro](../issues/50) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Selector de tema en navegación con persistencia en `localStorage` y contraste verificado. |
+| [HU41 Ancho del panel principal](../issues/51) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **En revisión.** Rejilla fluida integrada en `main`; pendiente completar verificación responsiva en todas las resoluciones. |
+| [HU42 Horario semanal automático](../issues/52) | — | — | — | — | — | — | **Absorbida en HU06, HU07 y HU11.** Cerrada como duplicada de historias ya implementadas. |
+| [HU43 Recuperación de contraseña](../issues/53) | △ | ✅ | ✅ | △ | ✅ | ✅ | **Preparada.** Depende de `HU20`/`HU21` y de definir proveedor SMTP; tokens de un solo uso con caducidad de 30 min. |
+| [HU44 Retos diarios de ajedrez](../issues/54) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Acotada a 5 retos diarios de mate en 1 jugada con respaldo local y validación en servidor. |
+| [HU45 Reto diario de Sudoku](#hu45--resolver-reto-diario-de-sudoku) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como historia independiente; generación determinista y validación de reglas en servidor. |
+| [HU46 Partida rápida de 2048](#hu46--jugar-partida-de-2048-en-descansos) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como minijuego independiente ejecutado en cliente con persistencia por usuario. |
+| [HU47 Reto de memoria Simon](#hu47--jugar-reto-de-memoria-secuencial-simon) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como minijuego independiente de secuencias con récord local por usuario. |
+| [HU48 Ranking privado con amigos](../issues/55) | △ | ✅ | ✅ | △ | △ | ✅ | **Propuesta.** Agrupa 3 capacidades (amistades, cronómetro real y ranking); debe dividirse en 3 HU atómicas antes de entrar en sprint. |
 
-## 3. Notas
+## 3. Conclusiones del refinamiento INVEST
 
-1. **Dependencias y solapamientos:** identificar HU06 como motor y HU02/HU05/HU08/HU11/HU12/HU13 como fuentes de configuración o reglas; evitar dependencias circulares. HU07 absorbe preferiblemente HU09. HU18 puede actuar como historia contenedora del dashboard y HU22/HU24/HU25 como subhistorias o indicadores. Documentar claramente que HU04 es gestión de entregas con fechas y HU27 es una lista rápida.
-2. **Criterios verificables:** añadir para cada HU casos válidos, inválidos, vacíos, límites y permisos de acceso cuando aplique. Evitar «correctamente», «próximos» o «importante» sin umbral observable.
-3. **Estimación:** los issues incluyen estimaciones iniciales en días, pero las notas de estimación ágil explican puntos de historia relativos y Planning Poker. Reestimar en equipo y registrar incertidumbre; no confundir estimación con duración garantizada.
-4. **Pruebas:** distinguir aceptación funcional/caja negra de pruebas unitarias del backend. En HU20/HU21/HU27–HU29 revisar aislamiento de usuarios; no declarar ejecución exitosa sin resultados.
-5. **Trazabilidad y Scrum:** enlazar HU ↔ criterios ↔ tareas/PR ↔ pruebas ↔ defectos; mantener estados reales, Sprint Goal y Definition of Done. La existencia de criterios de aceptación no demuestra la entrega de un incremento.
-6. **Refinamiento propuesto, no cambio aplicado:** conservar las historias originales hasta la decisión del equipo; este documento no cierra issues ni modifica el alcance aprobado.
+1. **Eliminación de duplicidades mediante consolidación:** Siete historias (`HU03`, `HU08`, `HU09`, `HU22`, `HU24`, `HU25` y `HU42`) se han absorbido formalmente en sus historias contenedoras (`HU04`, `HU06`, `HU07` y `HU18`), evitando estimaciones dobles y criterios contradictorios.
+2. **Desacoplamiento entre configuración y motor:** Las reglas de planificación (`HU02`, `HU05`, `HU11`, `HU12`, `HU13` y `HU16`) se especifican y prueban como configuración persistente por usuario, mientras que el cálculo de horarios y resolución de conflictos se concentra en `HU06`.
+3. **Control de tamaño (`Small`) en ampliaciones recientes:** Los tres minijuegos incorporados en *Juegos mentales* (`Sudoku diario`, `2048` y `Simon`) se separaron de `HU44` en historias independientes (`HU45`–`HU47`). Del mismo modo, `HU48` (`#55`) queda marcada para subdividirse en tres historias atómicas antes de planificarse.
+4. **Criterios verificables (`Testable`) homogéneos:** Todas las historias vigentes incluyen escenarios de éxito, validación de entradas inválidas o límites, comportamiento ante estados vacíos y aislamiento estricto de datos por cuenta autenticada.
 
