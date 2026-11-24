@@ -76,3 +76,22 @@
 3. **Control de tamaño (`Small`) en ampliaciones recientes:** Los tres minijuegos incorporados en *Juegos mentales* (`Sudoku diario`, `2048` y `Simon`) se separaron de `HU44` en historias independientes (`HU45`–`HU47`). Del mismo modo, `HU48` (`#55`) queda marcada para subdividirse en tres historias atómicas antes de planificarse.
 4. **Criterios verificables (`Testable`) homogéneos:** Todas las historias vigentes incluyen escenarios de éxito, validación de entradas inválidas o límites, comportamiento ante estados vacíos y aislamiento estricto de datos por cuenta autenticada.
 
+# 4. Plan de resolución para los criterios condicionados (`△`)
+
+En un backlog evolutivo estructurado por incrementos verticales (*vertical slicing*), la presencia puntual de criterios marcados como condicionados (`△`) responde a dependencias funcionales naturales entre entregas o a incertidumbres técnicas acotadas, y no a defectos estructurales del producto. Para llevar el 100 % de las historias pendientes al cumplimiento pleno de **INVEST** antes de comprometerlas en futuros sprints, se establecen tres estrategias de resolución:
+
+### 4.1. Desacoplamiento mediante contratos de datos (`HU10`, `HU14`, `HU15`, `HU18`, `HU28`, `HU29`, `HU38`, `HU43`)
+Las extensiones funcionales sobre entidades ya existentes —como filtrar (`HU28`), buscar (`HU29`) o deshacer el borrado (`HU38`) sobre la lista de To-Dos (`HU27`), así como gestionar el ciclo de vida de las sesiones persistidas (`HU10`, `HU14`, `HU15`, `HU18`) o restablecer contraseñas (`HU43`)— mantienen una dependencia secuencial respecto a su entidad base, pero **carecen de bloqueos mutuos o dependencias circulares** entre sí.
+- **Acción correctiva:** Cada historia se desarrolla y verifica de forma autónoma frente a un contrato de datos explícito en SQLite mediante datos de prueba aislados (*fixtures* y *mocks*), permitiendo que distintos miembros del equipo trabajen en paralelo sobre ellas una vez disponible la entidad base.
+
+### 4.2. Reducción de incertidumbre técnica mediante *Spikes* (`HU17`, `HU43`)
+Las historias `HU17` (importación del horario mediante imagen) y `HU43` (recuperación segura de contraseña) presentan el criterio **Estimable (`E`)** condicionado únicamente por la elección previa de componentes externos (librería de reconocimiento óptico OCR en `HU17` y proveedor de envío de correo SMTP en `HU43`).
+- **Acción correctiva:** Antes de incorporar cada historia a un sprint, se ejecuta una tarea técnica exploratoria acotada en tiempo (*Spike* de 4 horas) para validar la librería OCR sobre capturas reales de horarios académicos y definir la configuración SMTP mediante variables de entorno, consolidando así una estimación definitiva.
+
+### 4.3. Subdivisión de historias compuestas en entregas atómicas (`HU48` / Issue #55)
+La propuesta `HU48` (*Ranking privado de horas reales de estudio con amigos*) agrupa tres capacidades funcionales de distinta naturaleza que exceden el tamaño recomendable para un único sprint (`Small`) y dificultan su estimación conjunta (`Estimable`).
+- **Acción correctiva:** Antes de su planificación, se descompone en tres historias independientes con valor propio para el usuario:
+  1. **Gestión de amistades entre usuarios:** Envío, aceptación y rechazo de solicitudes de amistad entre cuentas registradas (1,5 días).
+  2. **Registro cronometrado de sesiones reales de estudio:** Cronómetro con control de pausas que persiste el tiempo efectivo estudiado en SQLite, aportando valor individual al estudiante con independencia de la red social (2 días).
+  3. **Ranking privado entre amigos:** Clasificación semanal, mensual y acumulada calculada en servidor exclusivamente entre amistades aceptadas con consentimiento activo de privacidad (1,5 días).
+
