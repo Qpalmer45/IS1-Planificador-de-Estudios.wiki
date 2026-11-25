@@ -83,4 +83,4 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 ## Pendiente para cerrar el Paso 1
 
 - Contrastar prioridad y sprint con el tablero de GitHub Projects, si existe (requiere acceso del propietario).
-- Resolver las discrepancias de estado (HU02, HU09, HU11, HU45–HU47); corresponden sobre todo a los Pasos 2 y 9.
+
