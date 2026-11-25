@@ -537,7 +537,8 @@ Para garantizar la coherencia funcional y el cumplimiento de los criterios **INV
 - **Criterios de aceptación:**
   - **CA01:** El usuario puede crear un nuevo To-Do con título válido, editar su texto y eliminarlo.
   - **CA02:** El usuario puede marcar un To-Do como completado o desmarcarlo a pendiente, diferenciándose visualmente ambos estados.
-  - **CA03:** La API valida las entradas (rechazando títulos vacíos o valores no booleanos en el estado, y devolviendo `404` si el elemento no existe o pertenece a otra cuenta) y persiste los datos en SQLite por usuario.
+  - **CA03:** El usuario puede alternar entre visualizar todas las tareas rápidas, únicamente las pendientes o únicamente las completadas.
+  - **CA04:** La API valida las entradas (rechazando títulos vacíos o valores no booleanos en el estado, y devolviendo `404` si el elemento no existe o pertenece a otra cuenta) y persiste los datos en SQLite por usuario.
 
 - **Evidencias:** Implementado en `main` (`app.py`, `templates/index.html`, `static/app.js`) y verificado mediante `tests/test_app.py` (incluidas las validaciones de `#34` y `#35`).
 
@@ -545,7 +546,7 @@ Para garantizar la coherencia funcional y el cumplimiento de los criterios **INV
 
 - **Issue:** [Issue #36](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/36)
 
-- **Estado:** Terminada (Cerrada en GitHub como `completed` y verificada)
+- **Estado:** Absorbida(Cerrada en GitHub como `completed` y verificada)
 
 - **Historia:** Como usuario, quiero filtrar mi lista de To-Dos entre todas, pendientes y completadas para centrarme en las tareas que requieren atención.
 
