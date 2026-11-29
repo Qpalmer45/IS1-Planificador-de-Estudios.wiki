@@ -41,11 +41,15 @@ Durante este Sprint se han implementado las historias de usuario HU01 y HU23 sob
 
 ## Sprint Retrospective 
 **Puntos que salieron bien**  
-
+La coordinación entre los miembros del equipo fue mejor a la hora de trabajar en el proyecto y, sobre todo, la estimación de tiempo sobre las tareas mejoró, haciendo que no quedasen historias de usuario sin hacer o terminar a diferencia del anterior Sprint. En relación a lo último, se tuvo más en cuenta la gestión de riesgos para elegir un Sprint backlog reducido tomando como un factor los exámenes que teníamos.  
+También mejoró nuestro modo de trabajo con asistencia de la IA en comparación al Sprint pasado gracias a la adición de comentarios que hicieron mejor nuestro entendimiento del código ya presente y el que se llegase a generar.
 
 **Problemas encontrados**  
-  
+Aunque se mejoró el uso de la IA como fue dicho, aún es necesario familiarizarse más con las tecnologías que estamos utilizando para tener código de mejor calidad y trabajar de manera más fluida.  
+Además, la incorporación de las pruebas unitarias a mitad del Sprint, aunque llegaron a completarse por la menor carga elegida en el Sprint backlog, fue algo que no teníamos en cuenta como un riesgo. El desarrollo del código usando el TDD y estas pruebas unitarias también disrumpió un poco nuestro flujo de trabajo e hizo que se tuviera que adaptar a ello.  
 
 **A tener en cuenta para futuros Sprints**  
-
+ - El desarrollo fue lento al principio del Sprint, por lo que debería de mejorarse la distribución para futuro.  
+ - Como fue dicho anteriormente, se debe mejorar nuestro manejo del código y las tecnologías utilizadas.
+ - Se debe de seguir utilizando el TDD para la implementación de las futuras funcionalidades de la aplicación web.
 
