@@ -22,7 +22,7 @@ El objetivo de este Sprint va a ser continuar con la implementación de historia
 ## Scrum — evidencias del sprint
 
 ### Sprint Planning
-El Sprint backlog propuesto anteriormente fue elegido para cumplir el Sprint goal, intentando implementar estas funcionalidad usando TDD trabajando todo el equipo en ellas. Se ha elegido una mayor cantidad de historias de usuario en comparación a otros Sprints, pero estimamos que se podrán realizar todas gracias a la mayor familiaridad con el flujo de trabajo.
+El Sprint backlog propuesto anteriormente fue elegido para cumplir el Sprint goal, intentando implementar estas funcionalidad usando TDD trabajando todo el equipo en ellas. Se ha elegido una mayor cantidad de historias de usuario en comparación a otros Sprints, pero estimamos que se podrán realizar todas gracias a la mayor familiaridad con el flujo de trabajo. También aplicaremos de mejor manera la metodología de "commit intensive" intentando subir al repositorio remoto los cambios que hagamos de forma mas frecuente.
 
 ### Sprint Review
 * **Logros alcanzados:** se consiguieron implementar distintas funcionalidades a la aplicación web a partir de lo planeado al principio del Sprint, incluyendo una que podría verse cómo una de gran importancia (generación de un plan de estudio), y adaptar algunas pasadas para que no hubiese problemas, todo cono sus respectivas pruebas unitarias. También se avanzó en la documentación, sobre todo en la resolución de problemas en las historias de usuario y el RTF propuesto por otro grupo:
