@@ -50,7 +50,6 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 - **Próximos pasos:** Retomar en el siguiente Sprint la historia pendiente **HU07 (Calendario semanal)**, conectarla con el horario de clases ya implementado (**HU05**), la disponibilidad semanal (**HU02**) y el registro de exámenes (**HU03**), y preparar el terreno para el motor de generación automática del plan de estudio (**HU06**).
 
 ### Sprint Retrospective
-
 **Puntos que salieron bien**
 - **Consolidación del núcleo académico y del horario:** Se completó con éxito todo el bloque funcional asociado a las asignaturas individuales (temario, tareas con entregas, recordatorios, dificultad y prioridad) junto con la creación del horario de clases, dotando a la aplicación de una base sólida para la organización semanal.
 - **Mayor madurez técnica y calidad del código:** A diferencia de sprints anteriores, el equipo integró migraciones seguras en SQLite, validaciones robustas en el backend y una batería de pruebas unitarias para respaldar cada nueva funcionalidad.
