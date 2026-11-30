@@ -19,6 +19,9 @@ Las 2 Historias de Usuario seleccionadas y asumidas por el equipo para este Spri
 Además, fuera de las historias de usuario, la creación de pruebas unitarias tanto para el frontend como para el backend.
 
 ## Sprint Review
+
+**Referencia de cierre reconstruida.** El historial de `main` al 03/11/2026 corresponde al commit [`c3c8539`](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/commit/c3c8539).
+
 * **Logros alcanzados:** se completaron tanto las historias de usuarios escogidas para el Sprint Backlog (HU01 y HU23) como las pruebas unitarias para front y backend. También se completó la documentación de los anteriores Sprint que hacía falta mejorar (el Sprint review y Sprint retrospective) y se comentó exhaustivamente cada parte de código para su mejor entendimiento entre en equipo, facilidad de saber la funcionalidad de cada parte en caso de error o querer hacer cambios, y mejor uso de la IA para ayudar a desarrollar el proyecto.  
 * **Problemas encontrados:** primera vez trabajando con pruebas unitarias, lo que requirió investigación sobre cómo realizarlos y aplicarlos en nuestro código. La gran cantidad de estas pruebas hizo que no se pudiera avanzar demasiado en el desarrollo de más funcionalidades para la aplicación, y aunque esto se tuvo en cuenta durante el Sprint planning para elegir un Sprint backlog reducido, resultará en comenzar a trabajar en funcionalidades que creemos esenciales como el manejo de horarios en Sprints futuros.  
 * **Próximos pasos:** como se dijo en el anterior apartado, se quiere empezar ya a implementar funcionalidades relacionadas con la creación de un horario y planificación de estudios sobre este. Después de lo hecho en este Sprint, se quiere seguir trabajando con el TDD, desarrollando pruebas antes si quiera de escribir el código de estas funciones.  
