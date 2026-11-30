@@ -53,6 +53,9 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 - Seguimiento: Inspección diaria en los Daily Scrums de 15 minutos mediante el seguimiento de las tarjetas en el tablero de GitHub Projects.
 
 ### Sprint Review
+
+**Referencia de cierre reconstruida.** El historial de `main` al 20/10/2026 corresponde al commit [`a61cbc3`](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/commit/a61cbc3).
+
 * **Logros alcanzados:** se completaron las historias de usuario HU20(registro), HU21(inicio de sesión) y HU27(lista de to-dos) mientras que la HU23(apartado por asignatura) y la HU01(gestión de asignaturas) siguen en progreso, teniendo ya su pestaña dentro de la aplicación web. 
 * **Problemas encontrados:** se han elegido tecnologías y la dinámica de frontend y backend con las que no tenía experiencia ningún participante del equipo, por lo que el desarrollo inicial de la aplicación junto con su servidor y base de datos fue costoso y acabó necesitando la ayuda de la inteligencia artificial generativa. Por ello se acabó infraestimando el tiempo requerido para realizar cada una de las historias de usuario.
 * **Próximos pasos:** se quieren seguir implementando más funcionalidades en forma de historias de usuario y refinar el código ya hecho una vez se tenga mejor entendimiento de este y de las tecnologías empleadas.
