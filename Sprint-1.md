@@ -12,6 +12,9 @@ Establecer la visión general de la idea del proyecto, además de sus funcionali
 No hay un Sprint backlog pues es en este primer Sprint en el que desarrollaremos las Historias de Usuario que tomaremos para realizar en los siguientes.
 
 ## Sprint Review
+
+**Referencia de cierre reconstruida.** El historial de `main` al 02/10/2026 corresponde al commit [`6b052b8`](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/commit/6b052b8). Las [issues #1–#20](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues?q=is%3Aissue+created%3A2026-09-18..2026-10-02) documentan el Product Backlog inicial.
+
 * **Logros alcanzados:** Se cumplió el objetivo de planificación inicial del proyecto junto con la elaboración de Historias de usuario y un tablero de workflow. También se empezó a usar Github para el control de versiones y la documentación. Se consiguió en su totalidad las metas que se propusieron al principio del sprint .
 * **Problemas encontrados:** Al ser la primera vez que se trabaja de este modo, el ritmo inicial fue lento y no se realizó desarrollo de código en este sprint. En concreto, fue difícil manejar las distintas funcionalidades que ofrece Github y a la hora de hacer las historias de usuario, hubo algunos problemas en cuanto a decidir si se estaba redactando realmente una historia de usuario, la existencia de algunas dependencias entre algunas de ellas, y que algunas contenían esencialmente la misma funcionalidad que otras o parte de ella. 
 * **Próximos pasos:** ya se discutirá en el próximo Sprint planning, pero en el siguiente Sprint se quiere empezar ya a desarrollar el código de la aplicación web.
