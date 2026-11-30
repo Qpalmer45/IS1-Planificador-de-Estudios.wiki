@@ -39,6 +39,9 @@ Para considerar completada cualquier Historia de Usuario del Sprint, debe cumpli
 - **Seguimiento:** Revisión periódica del avance y resolución de bloqueos mediante reuniones de seguimiento del equipo y actualización del estado de las tarjetas en GitHub Projects.
 
 ### Sprint Review
+
+**Referencia de cierre reconstruida.** El historial de `main` al 17/11/2026 corresponde al commit [`bf8af39`](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/commit/bf8af39).
+
 - **Logros alcanzados:** Se logró avanzar de forma sólida e implementar satisfactoriamente tanto las historias centradas en la gestión académica y personalización como la gestión del horario de clases:
   - **HU04 (Gestión de tareas y entregas):** Implementada con creación, edición, borrado, tiempo estimado y validación de fechas límite (incluyendo la corrección de la incidencia #48 para impedir fechas anteriores al día actual).
   - **HU05 (Creación de un horario de clases):** Implementada correctamente en base de datos, backend, interfaz y pruebas unitarias, permitiendo registrar, editar y eliminar las franjas horarias de clases por día sin solapamientos.
