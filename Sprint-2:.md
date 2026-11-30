@@ -37,12 +37,6 @@ La aplicación será web. Por decisión actual del equipo, se utilizarán Python
 ### Aspectos técnicos pendientes
 La comunicación entre JavaScript y Python se implementará mediante peticiones HTTP asíncronas utilizando la API fetch() con mensajes en formato JSON.
 
-## Definición de "Terminado" (Definition of Done)
-Para considerar completada cualquier Historia de Usuario del Sprint, debe cumplir:
-- Código alojado en el repositorio central de GitHub mediante la rama correspondiente.
-- Interfaz web funcional y probada localmente sin errores en el navegador.
-- Revisión de código realizada por al menos otro miembro del equipo mediante un Pull Request.
-
 ## Scrum — evidencias del sprint
 
 ### Sprint Planning
