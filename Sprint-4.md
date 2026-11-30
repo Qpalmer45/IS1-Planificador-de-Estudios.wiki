@@ -23,13 +23,6 @@ Se han seleccionado las siguientes 6 Historias de Usuario para desarrollarse en 
 - HU19 - Recordatorios.
 - HU26 - Gestión del temario por asignatura.
 
-## Definición de "Terminado" (Definition of Done)
-Para considerar completada cualquier Historia de Usuario del Sprint, debe cumplir:
-- Código alojado en el repositorio central de GitHub mediante la rama correspondiente e integrado en `main`.
-- Persistencia verificada en la base de datos SQLite y endpoints REST operativos sin errores en el navegador.
-- Pruebas unitarias automatizadas (`unittest` / tests de interfaz) implementadas y superadas correctamente.
-- Revisión de código realizada por al menos otro miembro del equipo antes de su integración final.
-
 ## Scrum — evidencias del sprint
 
 ### Sprint Planning
