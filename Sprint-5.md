@@ -2,7 +2,7 @@
 
 Número del sprint: 5  
 Duración: 2 semanas (17/11/2026 - 01/12/2026)  
-Estado: Termminado  
+Estado: Terminado  
 
 ## Objetivo del sprint (Sprint Goal)
 El objetivo de este Sprint va a ser continuar con la implementación de historias de usuario, centrándonos en la generación de un plan de estudio ahora que ya están otras funcionalidades que la complementan/apoyan, y acompañándolo con otras historias de usuarios como las diseñadas para la accesibilidad o personalización de la aplicación web.
