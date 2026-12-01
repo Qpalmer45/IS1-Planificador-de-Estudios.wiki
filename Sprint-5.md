@@ -8,7 +8,7 @@ Estado: En curso
 El objetivo de este Sprint va a ser continuar con la implementación de historias de usuario, centrándonos en la generación de un plan de estudio ahora que ya están otras funcionalidades que la complementan/apoyan, y acompañándolo con otras historias de usuarios como las diseñadas para la accesibilidad o personalización de la aplicación web.
 
 ## Sprint Backlog (Historias de Usuario del Sprint)
- - HU13 Horas deseadas por asignatura  
+ - HU13 - Horas deseadas por asignatura  
  - HU44 - Resolver retos diarios de ajedrez para activar la mente  
  - HU40 - Elegir entre modo claro y oscuro  
  - HU45 - Resolver reto diario de Sudoku  
