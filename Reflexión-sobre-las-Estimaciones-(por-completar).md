@@ -43,3 +43,16 @@ Las dos historias fueron completadas, alcanzándose un cumplimiento funcional de
 La incorporación de pruebas unitarias supuso una carga adicional, pero la reducción del alcance permitió completar los objetivos previstos. También se tuvo en cuenta la menor disponibilidad del equipo debido a los exámenes universitarios.
 
 **Lección aprendida:** Una planificación conservadora y ajustada a la capacidad real del equipo permite obtener incrementos de mayor calidad y reducir el trabajo pendiente.
+## 5. Sprint 4: Dependencias y complejidad técnica
+
+Se seleccionaron seis historias de usuario, con una estimación orientativa conjunta de nueve días de esfuerzo.
+
+Al finalizar el Sprint se habían completado cinco de las seis historias previstas, quedando HU07, relativa al calendario semanal, pendiente para el siguiente Sprint.
+
+El porcentaje de cumplimiento fue del 83,33 %.
+
+La principal desviación estuvo relacionada con la complejidad del horario de clases y las dependencias entre distintas funcionalidades.
+
+La estimación individual de una historia de usuario no reflejaba completamente el impacto de las tareas de integración con otros componentes.
+
+**Lección aprendida:** Es necesario identificar las dependencias antes de realizar las estimaciones y establecer un orden de ejecución que reduzca los bloqueos entre tareas.
