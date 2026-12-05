@@ -67,3 +67,22 @@ Según la Sprint Review, se alcanzaron los objetivos funcionales previstos, incl
 No obstante, la complejidad del algoritmo de planificación, las correcciones de errores y las tareas derivadas de las Revisiones Técnicas Formales añadieron trabajo adicional.
 
 **Lección aprendida:** La experiencia adquirida mejora la capacidad de estimación, pero sigue siendo necesario reservar margen para integración, pruebas, revisiones y posibles imprevistos.
+## 7. Comparativa de resultados
+
+| Sprint | HU seleccionadas | HU completadas según la Review | HU pendientes | Cumplimiento |
+|---|---:|---:|---:|---:|
+| Sprint 1 | No aplicable | No aplicable | No aplicable | No aplicable |
+| Sprint 2 | 5 | 3 | 2 | 60 % |
+| Sprint 3 | 2 | 2 | 0 | 100 % |
+| Sprint 4 | 6 | 5 | 1 | 83,33 % |
+| Sprint 5 | 10 | 10 | 0 | 100 % |
+
+El porcentaje de cumplimiento se calcula dividiendo el número de historias completadas según la Sprint Review entre las historias seleccionadas inicialmente.
+
+Estos porcentajes representan el cumplimiento del alcance planificado y no la precisión temporal de las estimaciones.
+
+Las historias trasladadas de un Sprint a otro se contabilizan como compromisos de cada Sprint, pero no como dos funcionalidades diferentes del producto.
+
+Se observa una mejora general respecto al Sprint 2, aunque el Sprint 4 evidencia que las dependencias técnicas todavía pueden producir desviaciones.
+
+Los resultados del Sprint 5 deben contrastarse con los criterios de aceptación y el estado de las Issues para confirmar el cierre definitivo de cada historia.
