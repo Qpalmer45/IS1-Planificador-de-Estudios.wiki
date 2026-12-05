@@ -1,6 +1,6 @@
 # Sprint 5 — Sprint Backlog
 
-**Proyecto:** Planificador de Estudios · Grupo 6 · Ingeniería del Software I (UCM)  
+ 
 **Periodo:** 17/11/2026–01/12/2026 · **Duración:** 2 semanas · **Estado:** Terminado  
 
 ## Sprint Goal
