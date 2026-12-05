@@ -146,6 +146,16 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 - **R4 - Inexperiencia tecnológica:** Fue necesario adquirir conocimientos sobre unittest, Jest y Test Driven Development (TDD).
 - **R9 - Adecuación a la evaluación:** Se identificó la necesidad de mejorar las pruebas automatizadas y completar documentación conforme al feedback recibido en clase. 
 
+#### Medidas de mitigación y evolución
+
+- Se redujo el Sprint Backlog para ajustarlo a la disponibilidad real del equipo.
+- Se finalizaron las historias HU01 y HU23, pendientes del Sprint anterior.
+- Se incorporaron pruebas unitarias tanto para el frontend como para el backend.
+- Se mejoraron los comentarios del código y la documentación existente.
+- Se planteó continuar utilizando TDD en las siguientes funcionalidades.
+
+**Evaluación al cierre:** Los riesgos R1, R2 y R4 fueron mitigados parcialmente mediante una planificación más realista y la reducción del alcance. R9 disminuyó gracias a la incorporación de pruebas y mejoras documentales. Se completaron los objetivos del Sprint.
+
 *   **Sprint 4:**  
 
 *   **Sprint 5:**  
