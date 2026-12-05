@@ -124,6 +124,8 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 - **R1 - Subestimación del tiempo:** El tiempo necesario para desarrollar las historias de usuario fue superior al estimado inicialmente. HU01 y HU23 quedaron pendientes de finalizar.
 - **R4 - Inexperiencia tecnológica:** La falta de experiencia con Python, Flask, JavaScript y SQLite dificultó el desarrollo inicial.
+- **R6 - Integración Frontend/Backend:** La comunicación entre las interfaces, el servidor y la base de datos supuso una dificultad técnica durante la puesta en marcha.
+- **R7 - Cambios en requisitos:** Se concretó el alcance de las funcionalidades iniciales conforme avanzaba el desarrollo.
 
 *   **Sprint 3:**  
 
