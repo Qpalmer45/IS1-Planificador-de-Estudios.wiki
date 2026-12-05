@@ -176,3 +176,6 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 ### Sprint 5 (17/11/2026 - 01/12/2026)  
 
+- **R5 - Complejidad del algoritmo de priorización:** Se materializaron dificultades para distribuir las horas disponibles considerando objetivos semanales, prioridades, dificultad, exámenes y entregas.
+- **R6 - Integración Frontend/Backend:** Se detectaron inconsistencias visuales y problemas de integración de determinadas funcionalidades con el modo oscuro.
+
