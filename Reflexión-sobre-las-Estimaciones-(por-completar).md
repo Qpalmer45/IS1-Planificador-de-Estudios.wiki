@@ -56,3 +56,14 @@ La principal desviación estuvo relacionada con la complejidad del horario de cl
 La estimación individual de una historia de usuario no reflejaba completamente el impacto de las tareas de integración con otros componentes.
 
 **Lección aprendida:** Es necesario identificar las dependencias antes de realizar las estimaciones y establecer un orden de ejecución que reduzca los bloqueos entre tareas.
+## 6. Sprint 5: Consolidación de las estimaciones
+
+En este Sprint se seleccionaron diez historias de usuario, con una estimación orientativa conjunta de quince días de esfuerzo.
+
+El incremento del número de historias seleccionadas fue posible gracias a la mayor familiaridad del equipo con las tecnologías y la metodología de trabajo.
+
+Según la Sprint Review, se alcanzaron los objetivos funcionales previstos, incluyendo la generación automática del plan de estudio y el calendario semanal pendiente del Sprint anterior.
+
+No obstante, la complejidad del algoritmo de planificación, las correcciones de errores y las tareas derivadas de las Revisiones Técnicas Formales añadieron trabajo adicional.
+
+**Lección aprendida:** La experiencia adquirida mejora la capacidad de estimación, pero sigue siendo necesario reservar margen para integración, pruebas, revisiones y posibles imprevistos.
