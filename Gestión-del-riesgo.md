@@ -109,6 +109,15 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 - **R7 - Cambios en requisitos:** Se identificaron dependencias y solapamientos entre distintas historias de usuario.
 - **R9 - Adecuación a la evaluación:** Se identificó la necesidad de adaptar la documentación y la organización del proyecto a la metodología Scrum.
 
+#### Medidas de mitigación y evolución
+
+- Se estableció el Product Backlog inicial mediante Issues de GitHub.
+- Se configuró el tablero de seguimiento del trabajo.
+- Se definieron criterios de aceptación para las historias de usuario.
+- Se identificó la necesidad de distribuir mejor las tareas durante los siguientes Sprints.
+
+**Evaluación al cierre:** Se alcanzaron los objetivos de planificación inicial. Los riesgos R1 y R7 permanecen activos, mientras que R3 comienza a mitigarse mediante la familiarización con GitHub.
+
 *   **Sprint 2:**  
 
 *   **Sprint 3:**  
