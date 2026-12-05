@@ -127,6 +127,16 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 - **R6 - Integración Frontend/Backend:** La comunicación entre las interfaces, el servidor y la base de datos supuso una dificultad técnica durante la puesta en marcha.
 - **R7 - Cambios en requisitos:** Se concretó el alcance de las funcionalidades iniciales conforme avanzaba el desarrollo.
 
+#### Medidas de mitigación y evolución
+
+- Se consolidó la elección de Flask, Python, SQLite, HTML, CSS y JavaScript como tecnologías del proyecto.
+- Se completó la integración inicial entre el frontend, el backend y la base de datos.
+- Se finalizaron las historias HU20, HU21 y HU27.
+- Se trasladaron las historias HU01 y HU23 al siguiente Sprint.
+- Se propuso mejorar las estimaciones y la comprensión del código desarrollado con asistencia de IA.
+
+**Evaluación al cierre:** R1 y R4 se materializaron parcialmente, provocando retrasos en el desarrollo. R6 se mitigó mediante la integración funcional de los componentes. Se mantiene la supervisión de estos riesgos en el siguiente Sprint.
+
 *   **Sprint 3:**  
 
 *   **Sprint 4:**  
