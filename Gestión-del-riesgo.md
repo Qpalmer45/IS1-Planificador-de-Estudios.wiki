@@ -182,3 +182,29 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 - **R9 - Adecuación a la evaluación:** Las Revisiones Técnicas Formales pusieron de manifiesto aspectos del código, documentación y gestión que debían corregirse.
 - **R1 - Subestimación del tiempo:** Las tareas derivadas de las RTF añadieron carga de trabajo y dificultaron la coordinación con otros grupos.
 
+#### Medidas de mitigación y evolución
+
+- Se implementó el algoritmo de generación automática del plan de estudio mediante un desarrollo incremental.
+- Se ampliaron las pruebas unitarias para comprobar la distribución de horas, prioridades, objetivos semanales y restricciones horarias.
+- Se completó HU07, pendiente del Sprint anterior.
+- Se revisaron las historias de usuario conforme a los criterios INVEST, identificando duplicidades y dependencias innecesarias.
+- Se realizaron Revisiones Técnicas Formales y se documentaron sus hallazgos y propuestas de corrección.
+- Se incrementó la frecuencia de los commits para facilitar el seguimiento de los cambios.
+
+**Evaluación al cierre:** R5 se considera mitigado parcialmente tras la implementación del planificador y sus pruebas, aunque requiere supervisión ante futuras modificaciones. R7 y R9 disminuyen gracias a la revisión documental y las RTF. R1 permanece bajo seguimiento hasta la entrega final.
+
+#### Estado general de los riesgos tras el Sprint 5
+
+| Riesgo | Estado | Observaciones |
+|---|---|---|
+| R1 | Parcialmente mitigado | Mejora de las estimaciones y de la planificación. |
+| R2 | Bajo seguimiento | Adaptación de la carga de trabajo a los exámenes. |
+| R3 | Parcialmente mitigado | Mayor familiaridad con GitHub y frecuencia de commits. |
+| R4 | Parcialmente mitigado | Mayor dominio de las tecnologías seleccionadas. |
+| R5 | Parcialmente mitigado | Algoritmo implementado y respaldado por pruebas. |
+| R6 | Parcialmente mitigado | Integración funcional y corrección de incidencias. |
+| R7 | Parcialmente mitigado | Revisión del backlog mediante criterios INVEST. |
+| R8 | Bajo seguimiento | Pendiente de una evaluación específica de rendimiento. |
+| R9 | Parcialmente mitigado | RTF, pruebas y mejoras de la documentación. |
+| R10 | No materializado según los registros | Se mantiene la supervisión de la disponibilidad del equipo. |
+
