@@ -161,6 +161,9 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 #### Identificación y seguimiento de riesgos
 
 - **R1 - Subestimación del tiempo:** Las tareas relacionadas con la implementación del horario de clases consumieron más tiempo del previsto, quedando HU07 pendiente.
+- **R5 - Complejidad del algoritmo de priorización:** Se identificó la necesidad de consolidar las funcionalidades de gestión académica antes de desarrollar la generación automática del plan.
+- **R6 - Integración Frontend/Backend:** La incorporación de nuevas funcionalidades requirió cambios coordinados en la interfaz, la API y la base de datos.
+- **R7 - Cambios en requisitos:** Se detectaron dependencias entre la gestión del horario de clases y la implementación del calendario semanal.
 
 *   **Sprint 5:**  
 
