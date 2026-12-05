@@ -174,5 +174,5 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 **Evaluación al cierre:** R1 volvió a materializarse parcialmente, provocando el aplazamiento de una historia de usuario. R6 se mitigó mediante las validaciones y pruebas incorporadas. R5 permanece como riesgo prioritario de cara al siguiente Sprint.
 
-*   **Sprint 5:**  
+### Sprint 5 (17/11/2026 - 01/12/2026)  
 
