@@ -178,4 +178,7 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 - **R5 - Complejidad del algoritmo de priorización:** Se materializaron dificultades para distribuir las horas disponibles considerando objetivos semanales, prioridades, dificultad, exámenes y entregas.
 - **R6 - Integración Frontend/Backend:** Se detectaron inconsistencias visuales y problemas de integración de determinadas funcionalidades con el modo oscuro.
+- **R7 - Cambios en requisitos:** La revisión de las historias de usuario permitió detectar solapamientos, dependencias y criterios de aceptación mejorables.
+- **R9 - Adecuación a la evaluación:** Las Revisiones Técnicas Formales pusieron de manifiesto aspectos del código, documentación y gestión que debían corregirse.
+- **R1 - Subestimación del tiempo:** Las tareas derivadas de las RTF añadieron carga de trabajo y dificultaron la coordinación con otros grupos.
 
