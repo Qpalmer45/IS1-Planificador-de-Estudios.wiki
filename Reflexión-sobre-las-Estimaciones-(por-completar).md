@@ -15,3 +15,20 @@ No se estableció un Sprint Backlog de funcionalidades, dado que el objetivo pri
 Aunque se alcanzaron los objetivos previstos, parte del trabajo se concentró en la segunda mitad del Sprint. La falta de experiencia con Scrum y GitHub dificultó la distribución temporal de las tareas.
 
 **Lección aprendida:** Es necesario distribuir el trabajo desde el inicio del Sprint y considerar el tiempo de aprendizaje de las herramientas dentro de la planificación.
+## 3. Sprint 2: Primeras funcionalidades
+
+Se seleccionaron cinco historias de usuario:
+
+- HU01: Gestión de asignaturas.
+- HU20: Registro de usuario.
+- HU21: Inicio de sesión.
+- HU23: Apartado individual por asignatura.
+- HU27: Lista de To-Dos.
+
+Al finalizar el Sprint se completaron tres de las cinco historias seleccionadas, quedando HU01 y HU23 pendientes.
+
+El porcentaje de cumplimiento fue del 60 %.
+
+La principal causa de la desviación fue la falta de experiencia con las tecnologías seleccionadas y la complejidad de integrar el frontend, el backend y la base de datos.
+
+**Lección aprendida:** Las estimaciones deben contemplar el aprendizaje tecnológico, la integración de componentes y la resolución de errores, y no únicamente el desarrollo de las funcionalidades.
