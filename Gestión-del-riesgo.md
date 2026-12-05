@@ -65,7 +65,7 @@ Aplicando el **Principio de Pareto (Regla 80-20)**, deducimos que el 80% del pel
 ---
 
 ## 5. Plan de Reducción, Supervisión y Gestión del Riesgo (RSGR)
-A continuación, se detalla el plan de acción táctico para los 4 riesgos técnicos y de proyecto más graves (Top 3) detectados. Se ha optado por una estrategia de **Control/Mitigación**.
+A continuación, se detalla el plan de acción táctico para los riesgos técnicos y de proyecto más graves detectados. Se ha optado por una estrategia de **Control/Mitigación**.
 
 ### 3.1 Riesgo 1: [R5] Complejidad del algoritmo de priorización (IN)
 *   **3.1.1 Reducción:** Prototipado iterativo. Se comenzará en el Sprint 2 con un algoritmo "ficticio" o de reglas extremadamente simples. Solo se añadirá complejidad matemática en los últimos sprints cuando la base de la app esté estable. Aplicación de desarrollo incremental extremo.
