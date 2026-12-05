@@ -1,6 +1,5 @@
 # Sprint 2 — Sprint Backlog
-**Proyecto:** Planificador de Estudios · IS1, UCM · **Equipo:** Grupo 6  
-**Repositorio:** [main](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios) · **Tablero:** To Do → In Progress → In Review → Completed  
+ 
 **Periodo:** 02/10/2026–20/10/2026 · **Estado:** Finalizado  
 **Estimación:** días de esfuerzo orientativos (no puntos de historia). **Responsabilidad:** equipo de desarrollo; la asignación individual se registra en la issue correspondiente.  
 
