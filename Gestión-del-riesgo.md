@@ -156,7 +156,11 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 **Evaluación al cierre:** Los riesgos R1, R2 y R4 fueron mitigados parcialmente mediante una planificación más realista y la reducción del alcance. R9 disminuyó gracias a la incorporación de pruebas y mejoras documentales. Se completaron los objetivos del Sprint.
 
-*   **Sprint 4:**  
+### Sprint 4 (03/11/2026 - 17/11/2026)
+
+#### Identificación y seguimiento de riesgos
+
+- **R1 - Subestimación del tiempo:** Las tareas relacionadas con la implementación del horario de clases consumieron más tiempo del previsto, quedando HU07 pendiente.
 
 *   **Sprint 5:**  
 
