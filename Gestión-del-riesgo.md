@@ -118,7 +118,7 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 **Evaluación al cierre:** Se alcanzaron los objetivos de planificación inicial. Los riesgos R1 y R7 permanecen activos, mientras que R3 comienza a mitigarse mediante la familiarización con GitHub.
 
-*   **Sprint 2:**  
+### Sprint 2 (02/10/2026 - 20/10/2026)
 
 *   **Sprint 3:**  
 
