@@ -78,7 +78,7 @@ A continuación, se detalla el plan de acción táctico para los riesgos técnic
 *   **3.2.3 Gestión (Contingencia):** Si al cierre del Sprint 3 se constata que la velocidad del equipo es muy inferior a la estimada, el *Product Owner* reordenará y eliminará Historias de Usuario del *Product Backlog* que aporten menor valor, negociando el alcance final.
 
 ### 3.3 Riesgo 3: [R4] Inexperiencia técnica con Flask/Python (H)
-*   **3.3.1 Reducción:** Sesiones de "Programación en pareja" (Pair Programming, técnica extrema) entre el miembro con más conocimientos de Python y los que tengan menos. Inversión del Sprint 1 para realizar tutoriales y un "Hello World" con Base de Datos en lugar de desarrollar *features* complejas.
+C Sesiones de "Programación en pareja" (Pair Programming, técnica extrema) entre el miembro con más conocimientos de Python y los que tengan menos. Inversión del Sprint 1 para realizar tutoriales y un "Hello World" con Base de Datos en lugar de desarrollar *features* complejas.
 *   **3.3.2 Supervisión:** En las revisiones de código previas a aprobar *Pull Requests* en GitHub. El Scrum Master verificará en las *Sprint Retrospectives* el nivel de confort del equipo con las herramientas.
 *   **3.3.3 Gestión (Contingencia):** Si Flask resulta inabarcable en el marco de tiempo, se transferirá el riesgo simplificando la arquitectura técnica: se eliminará el backend complejo y se utilizará *LocalStorage* en el navegador o un backend genérico "BaaS" muy básico solo para poder pasar la evaluación.
 
@@ -98,3 +98,15 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 *   **Sprint Planning:** Antes de comprometer el *Sprint Backlog*, el equipo revisará brevemente la tabla de riesgos para asegurar que no se están asumiendo tareas que detonen de golpe los riesgos IN o H.
 *   **Daily Scrum:** Se utilizarán las reuniones para comprobar que no existen problemas relacionados a los riesgos mencionados y en su caso, aplicar o buscar soluciones.
 *   **Sprint Retrospective:** Se reservarán los últimos 10 minutos para evaluar si la probabilidad o las consecuencias de los riesgos documentados han subido o bajado. Si se detectan nuevos, se actualizará el Plan RSGR.
+
+## 7. Seguimiento de los Riesgos por Sprint
+*   **Sprint 1:**  
+
+*   **Sprint 2:**  
+
+*   **Sprint 3:**  
+
+*   **Sprint 4:**  
+
+*   **Sprint 5:**  
+
