@@ -120,6 +120,11 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 ### Sprint 2 (02/10/2026 - 20/10/2026)
 
+#### Identificación y seguimiento de riesgos
+
+- **R1 - Subestimación del tiempo:** El tiempo necesario para desarrollar las historias de usuario fue superior al estimado inicialmente. HU01 y HU23 quedaron pendientes de finalizar.
+- **R4 - Inexperiencia tecnológica:** La falta de experiencia con Python, Flask, JavaScript y SQLite dificultó el desarrollo inicial.
+
 *   **Sprint 3:**  
 
 *   **Sprint 4:**  
