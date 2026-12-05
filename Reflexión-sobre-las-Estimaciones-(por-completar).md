@@ -32,3 +32,14 @@ El porcentaje de cumplimiento fue del 60 %.
 La principal causa de la desviación fue la falta de experiencia con las tecnologías seleccionadas y la complejidad de integrar el frontend, el backend y la base de datos.
 
 **Lección aprendida:** Las estimaciones deben contemplar el aprendizaje tecnológico, la integración de componentes y la resolución de errores, y no únicamente el desarrollo de las funcionalidades.
+## 4. Sprint 3: Adaptación de la planificación
+
+Tras las desviaciones del Sprint anterior, se decidió reducir el número de historias de usuario seleccionadas.
+
+Se planificó finalizar HU01 y HU23, además de incorporar pruebas unitarias de frontend y backend y mejorar la documentación.
+
+Las dos historias fueron completadas, alcanzándose un cumplimiento funcional del 100 %.
+
+La incorporación de pruebas unitarias supuso una carga adicional, pero la reducción del alcance permitió completar los objetivos previstos. También se tuvo en cuenta la menor disponibilidad del equipo debido a los exámenes universitarios.
+
+**Lección aprendida:** Una planificación conservadora y ajustada a la capacidad real del equipo permite obtener incrementos de mayor calidad y reducir el trabajo pendiente.
