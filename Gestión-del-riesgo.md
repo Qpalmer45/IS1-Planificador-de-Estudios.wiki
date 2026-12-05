@@ -106,6 +106,8 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 - **R1 - Subestimación del tiempo:** Se observó un ritmo de trabajo inicialmente lento, concentrándose parte de las tareas en la segunda mitad del Sprint.
 - **R3 - Control de versiones:** Se detectaron dificultades iniciales en el manejo de las herramientas de GitHub
+- **R7 - Cambios en requisitos:** Se identificaron dependencias y solapamientos entre distintas historias de usuario.
+- **R9 - Adecuación a la evaluación:** Se identificó la necesidad de adaptar la documentación y la organización del proyecto a la metodología Scrum.
 
 *   **Sprint 2:**  
 
