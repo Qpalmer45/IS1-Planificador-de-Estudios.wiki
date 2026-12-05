@@ -86,3 +86,29 @@ Las historias trasladadas de un Sprint a otro se contabilizan como compromisos d
 Se observa una mejora general respecto al Sprint 2, aunque el Sprint 4 evidencia que las dependencias técnicas todavía pueden producir desviaciones.
 
 Los resultados del Sprint 5 deben contrastarse con los criterios de aceptación y el estado de las Issues para confirmar el cierre definitivo de cada historia.
+
+## 8. Conclusiones y medidas de mejora
+
+La experiencia adquirida durante el proyecto ha permitido mejorar progresivamente la capacidad del equipo para estimar y distribuir el trabajo.
+
+Las principales causas de desviación identificadas han sido:
+
+- Falta de experiencia tecnológica.
+- Subestimación de la complejidad de las funcionalidades.
+- Dependencias entre historias de usuario.
+- Disponibilidad variable por obligaciones académicas.
+- Trabajo adicional derivado de las pruebas y las RTF.
+- Necesidad de corregir errores de funcionalidades anteriores.
+
+Para mejorar las estimaciones en futuros proyectos, se proponen las siguientes medidas:
+
+1. Descomponer las historias de usuario complejas en tareas más pequeñas.
+2. Estimar conjuntamente las tareas durante el Sprint Planning.
+3. Tener en cuenta la disponibilidad real de cada integrante.
+4. Identificar las dependencias antes de seleccionar el Sprint Backlog.
+5. Reservar margen para pruebas, integración y correcciones.
+6. Registrar el esfuerzo real dedicado a cada tarea.
+7. Comparar las estimaciones con los resultados al finalizar cada Sprint.
+8. Utilizar las retrospectivas para ajustar las estimaciones futuras.
+
+La principal conclusión es que una buena estimación no consiste únicamente en calcular el tiempo de desarrollo, sino en considerar todos los factores que intervienen en la entrega de un incremento de software de calidad.
