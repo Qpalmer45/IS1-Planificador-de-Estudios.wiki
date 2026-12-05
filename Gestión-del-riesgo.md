@@ -102,6 +102,11 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 ## 7. Seguimiento de los Riesgos por Sprint
 ### Sprint 1 (18/09/2026 - 02/10/2026)  
 
+#### Identificación y seguimiento de riesgos
+
+- **R1 - Subestimación del tiempo:** Se observó un ritmo de trabajo inicialmente lento, concentrándose parte de las tareas en la segunda mitad del Sprint.
+- **R3 - Control de versiones:** Se detectaron dificultades iniciales en el manejo de las herramientas de GitHub
+
 *   **Sprint 2:**  
 
 *   **Sprint 3:**  
