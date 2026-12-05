@@ -164,6 +164,15 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 - **R5 - Complejidad del algoritmo de priorización:** Se identificó la necesidad de consolidar las funcionalidades de gestión académica antes de desarrollar la generación automática del plan.
 - **R6 - Integración Frontend/Backend:** La incorporación de nuevas funcionalidades requirió cambios coordinados en la interfaz, la API y la base de datos.
 - **R7 - Cambios en requisitos:** Se detectaron dependencias entre la gestión del horario de clases y la implementación del calendario semanal.
+#### Medidas de mitigación y evolución
+
+- Se priorizó la finalización del horario de clases (HU05) frente al desarrollo simultáneo del calendario semanal.
+- Se completaron HU04, HU05, HU12, HU19 y HU26.
+- Se incorporaron validaciones de datos y pruebas unitarias para las nuevas funcionalidades.
+- Se corrigió la incidencia #48, relacionada con la introducción de fechas límite anteriores al día actual.
+- Se trasladó HU07 al Sprint 5 para completar las funcionalidades necesarias antes de generar automáticamente el plan de estudio.
+
+**Evaluación al cierre:** R1 volvió a materializarse parcialmente, provocando el aplazamiento de una historia de usuario. R6 se mitigó mediante las validaciones y pruebas incorporadas. R5 permanece como riesgo prioritario de cara al siguiente Sprint.
 
 *   **Sprint 5:**  
 
