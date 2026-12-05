@@ -137,7 +137,14 @@ Para asegurar que este documento no quede en el olvido, la monitorización y act
 
 **Evaluación al cierre:** R1 y R4 se materializaron parcialmente, provocando retrasos en el desarrollo. R6 se mitigó mediante la integración funcional de los componentes. Se mantiene la supervisión de estos riesgos en el siguiente Sprint.
 
-*   **Sprint 3:**  
+### Sprint 3 (20/10/2026 - 03/11/2026)
+
+#### Identificación y seguimiento de riesgos
+
+- **R1 - Subestimación del tiempo:** La incorporación de pruebas unitarias aumentó la carga de trabajo inicialmente prevista.
+- **R2 - Disponibilidad del equipo:** La proximidad de los exámenes universitarios condicionó la capacidad del equipo.
+- **R4 - Inexperiencia tecnológica:** Fue necesario adquirir conocimientos sobre unittest, Jest y Test Driven Development (TDD).
+- **R9 - Adecuación a la evaluación:** Se identificó la necesidad de mejorar las pruebas automatizadas y completar documentación conforme al feedback recibido en clase. 
 
 *   **Sprint 4:**  
 
