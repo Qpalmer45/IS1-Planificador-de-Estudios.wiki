@@ -11,15 +11,6 @@ Establecer la visión general de la idea del proyecto, además de sus funcionali
 * Empezar la documentación en Github (además de las Historias de Usuario, el read.me, licencia, etc).  
 No hay un Sprint backlog pues es en este primer Sprint en el que desarrollaremos las Historias de Usuario que tomaremos para realizar en los siguientes.
 
-## Riesgos y tratamiento
-| Riesgo | Efecto | Respuesta |
-|---|---|---|
-| Backlog demasiado grande | Pérdida de foco | Escoger MVP pequeño y ordenar por valor |
-| Solapamiento de HU | Doble trabajo | Revisar INVEST y relaciones |
-| Cambio de stack | Retrabajo | Fijar stack mínimo y justificarlo |
-| Plan sin pruebas | Defectos tardíos | Adoptar DoD desde el inicio |
-
-
 ## Sprint Review
 
 **Referencia de cierre reconstruida.** El historial de `main` al 02/10/2026 corresponde al commit [`6b052b8`](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/commit/6b052b8). Las [issues #1–#20](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues?q=is%3Aissue+created%3A2026-09-18..2026-10-02) documentan el Product Backlog inicial.
