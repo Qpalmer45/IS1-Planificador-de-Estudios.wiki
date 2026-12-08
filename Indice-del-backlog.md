@@ -4,7 +4,7 @@
 
 Primera versión. Tabla de correspondencia entre identificador de HU, número de issue, estado y dependencias. Es el Paso 1 de la auditoría de historias de usuario del 23 de noviembre de 2026.
 
-- **Estado en GitHub:** leído de las issues el 25 de noviembre de 2026. Ese día se crearon las issues de HU45–HU47 (#56–#58) y se alinearon con docs los títulos de #14, #20, #54 y #55.
+- **Estado en GitHub:** lectura inicial del 25 de noviembre de 2026. Estados de G4-G-02 actualizados el 8 de diciembre. Ese día se crearon las issues de HU45–HU47 (#56–#58) y se alinearon con docs los títulos de #14, #20, #54 y #55.
 - **Estado en docs:** el que declara `docs/entrega-final/Historias-de-usuario.md` en su ficha.
 - **Valor y estimación:** copiados de `docs/entrega-final/Historias-de-usuario.md`; no se han modificado.
 - **Prioridad:** la que declara cada ficha de `docs/entrega-final/Historias-de-usuario.md` en «Valor y prioridad», resumida a un nivel (Máxima, Alta, Media-alta, Media, Media-baja, Baja). «Sin definir» = la ficha no indica prioridad de ejecución. No se ha podido contrastar con GitHub Projects: ni el repositorio ni sus miembros consultados tienen un tablero accesible.
@@ -15,16 +15,16 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 | HU | Issue | Título | Estado en GitHub | Estado en docs | Valor | Prioridad | Estimación | Sprint | Dependencias | Discrepancia |
 |---|---|---|---|---|---|---|---|---|---|---|
 | HU01 | [#1](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/1) | Gestión de asignaturas | Cerrada (completed) | Terminada | Muy alto | Máxima | 1 día | Sprint 2–3 | — | |
-| HU02 | [#2](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/2) | Disponibilidad semanal | Abierta | Preparada | Muy alto | Alta | 1 día | Sin asignar | Disponibilidad recurrente por día pendiente. | Docs dicen preparada pero la issue está cerrada |
+| HU02 | [#2](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/2) | Disponibilidad semanal | Abierta | Preparada | Muy alto | Alta | 1 día | Sin asignar | HU05, HU06 (integración) | Disponibilidad recurrente por día pendiente. |
 | HU03 | [#3](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/3) | Registro de exámenes | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU04 (#4)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/4) | |
 | HU04 | [#4](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/4) | Gestión de tareas, entregas y exámenes | Cerrada (completed) | Terminada | Muy alto | Alta | 2 días | Sprint 4 | HU01 (exámenes) | |
 | HU05 | [#5](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/5) | Horario de clases | Cerrada (completed) | Terminada | Muy alto | Alta | 1 día | Sprint 4 | HU01 | |
 | HU06 | [#6](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | Generación automática del plan de estudio | Cerrada (completed) | Terminada | Muy alto | Máxima | 3 días | Sin asignar | HU01, HU02, HU04, HU05, HU11, HU12, HU13 | |
 | HU07 | [#7](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/7) | Calendario semanal | Cerrada (completed) | Terminada | Muy alto | Máxima | 2 días | Sprint 4 | HU06 (sesiones) | |
 | HU08 | [#8](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/8) | Priorización automática | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU06 (#6)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | |
-| HU09 | [#9](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9) | Horas de inicio y fin de las sesiones | Cerrada (duplicada) | Absorbida | — | — | — | — |  | Docs dicen absorbida pero la issue está abierta |
+| HU09 | [#9](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9) | Horas de inicio y fin de las sesiones | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por HU07 |  |
 | HU10 | [#10](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/10) | Edición manual de sesiones | Abierta | Propuesta | Alto | Media-alta | 2 días | Sin asignar | SP, HU06, HU07 | |
-| HU11 | [#11](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/11) | Descansos entre sesiones | Cerrada (completed) | Terminada | Alto | Sin definir | 1 día | Sin asignar |  | Docs dicen terminada pero la issue está abierta |
+| HU11 | [#11](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/11) | Descansos entre sesiones | Cerrada (completed) | Terminada | Alto | Sin definir | 1 día | Sin asignar | HU06 (consumo) |  |
 | HU12 | [#12](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/12) | Dificultad y prioridad de asignaturas | Cerrada (completed) | Terminada | Alto | Sin definir | 1 día | Sprint 4 | HU01; HU04 | |
 | HU13 | [#13](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/13) | Horas deseadas por asignatura | Cerrada (completed) | Terminada | Muy alto | Sin definir | 1 día | Sin asignar | HU01; HU06 (consumo) | |
 | HU14 | [#14](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/14) | Sesiones completadas y estado de seguimiento | Abierta | Propuesta | Medio | Media | 1,5 días | Sin asignar | SP, HU06 | |
@@ -58,9 +58,9 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 | HU42 | [#52](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/52) | Generar y visualizar el horario semanal de estudio automático | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU06 (#6)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6), [HU07 (#7)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/7), [HU09 (#9)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9), [HU11 (#11)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/11) | |
 | HU43 | [#53](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/53) | Recuperación segura de contraseña | Abierta | Preparada | Alto | Alta | 3 días | Sin asignar | HU20, HU21 | |
 | HU44 | [#54](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/54) | Resolver retos diarios de ajedrez para activar la mente | Cerrada (completed) | Terminada | Bajo-medio | Sin definir | 2 días | Sin asignar | Cuenta (progreso por usuario) | |
-| HU45 | [#56](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/56) | Resolver reto diario de Sudoku | Cerrada (completed) | Terminada | Bajo | Sin definir | 1,5 días | Sin asignar |  | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
-| HU46 | [#57](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/57) | Jugar partida de 2048 en descansos | Abierta | En revisión | Bajo | Sin definir | 1 día | Sin asignar | Pendiente verificar la adaptación a móvil y escritorio (CA03). | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
-| HU47 | [#58](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/58) | Jugar reto de memoria secuencial (Simon) | Cerrada (completed) | Terminada | Bajo | Sin definir | 1 día | Sin asignar |  | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
+| HU45 | [#56](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/56) | Resolver reto diario de Sudoku | Cerrada (completed) | Terminada | Bajo | Sin definir | 1,5 días | Sin asignar | Por definir |  |
+| HU46 | [#57](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/57) | Jugar partida de 2048 en descansos | Abierta | En revisión | Bajo | Sin definir | 1 día | Sin asignar | Por definir | Pendiente verificar la adaptación a móvil y escritorio (CA03). |
+| HU47 | [#58](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/58) | Jugar reto de memoria secuencial (Simon) | Cerrada (completed) | Terminada | Bajo | Sin definir | 1 día | Sin asignar | Por definir |  |
 | HU48 | [#55](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/55) | Ranking privado de horas reales de estudio con amigos | Abierta | Propuesta | Bajo-medio | Baja | 5 días | Sin asignar | TR, AF | |
 
 ## Revisión de estados (G4-G-02)
