@@ -54,7 +54,7 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 | HU38 | [#46](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/46) | Deshacer eliminación de una tarea rápida | Abierta | Preparada | Medio | Media-baja | 2 días | Sin asignar | HU27 | |
 | HU39 | [#47](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/47) | Confirmación antes de descartar cambios | Abierta | Preparada | Medio | Media-baja | 1 día | Sin asignar | HU01, HU04 | |
 | HU40 | [#50](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/50) | Elegir entre modo claro y oscuro | Cerrada (completed) | Terminada | Medio | Sin definir | 1 día | Sin asignar | — | |
-| HU41 | [#51](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/51) | Aprovechar el ancho disponible del panel principal | Cerrada (completed) | Terminada | Medio-alto | Sin definir | 0,5 días | Sin asignar | HU40 | |
+| HU41 | [#51](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/51) | Aprovechar el ancho disponible del panel principal | Abierta | En revisión | Medio-alto | Sin definir | 0,5 días | Sin asignar | HU40 | En revisión. A 768 px, las métricas se muestran en tres columnas y el criterio pide dos. |
 | HU42 | [#52](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/52) | Generar y visualizar el horario semanal de estudio automático | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU06 (#6)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6), [HU07 (#7)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/7), [HU09 (#9)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9), [HU11 (#11)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/11) | |
 | HU43 | [#53](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/53) | Recuperación segura de contraseña | Abierta | Preparada | Alto | Alta | 3 días | Sin asignar | HU20, HU21 | |
 | HU44 | [#54](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/54) | Resolver retos diarios de ajedrez para activar la mente | Cerrada (completed) | Terminada | Bajo-medio | Sin definir | 2 días | Sin asignar | Cuenta (progreso por usuario) | |
@@ -66,7 +66,7 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 ## Revisión de estados (G4-G-02)
 
 - HU16 coincide como terminada en la ficha y en la issue #16.
-- HU41 y HU46 verificadas en Chromium a tamaños de móvil, tableta y escritorio.
+- HU46 verificada en Chromium a tamaños de móvil, tableta y escritorio.
 
 ## Issues que no son historias
 
