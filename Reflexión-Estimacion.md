@@ -50,10 +50,8 @@ Con los conocimientos adquiridos en la asignatura y la experiencia acumulada tra
 | Dimensión | Cómo se hizo inicialmente (`Historias_de_usuario.md`) | Cómo habría sido mejor hacerlo (Enfoque recomendado) |
 | :--- | :--- | :--- |
 | **Unidad de medida** | **Días calendario** sin equivalencia horaria definida. | **Horas-persona (`ph`)** para subtareas técnicas ($\le 6\text{–}8\text{ h}$) combinadas con **Puntos de Historia** relativos (escala de Fibonacci) para dimensionar la complejidad de cada HU. |
-| **Granularidad previa** | Estimación directa sobre historias amplias o con solapamientos. | Refinamiento previo mediante **3 C** e **INVEST** para dividir historias grandes en cortes verticales pequeños, independientes y verificables antes de estimar. |
-| **Técnica de cálculo** | Valor único determinista basado en intuición optimista. | **Descomposición dual**: dividir la historia por actividades del proceso (Diseño, Backend, Frontend, Tests, Documentación) y estimar cada bloque con **tres valores** ($V_o, V_m, V_p$). |
-| **Gestión de incertidumbre** | Sin margen explícito para imprevistos ni escenarios de riesgo. | Cálculo del **Valor Esperado ponderado** $VE = \frac{V_o + 4V_m + V_p}{6}$ junto con un *buffer* del 15–20 % para integración y depuración. |
-| **Momento y calibración** | Estimación fija al principio de todo el proyecto sin datos previos. | **Estimación progresiva (*Rolling Wave*)**: retrasar la estimación detallada hasta el *Sprint Planning* inmediato y calibrar la capacidad semanal usando la **velocidad histórica real** de los Sprints previos. |
+| **Técnica de cálculo** | Valor único basado en intuición optimista. | **Descomposición dual**: dividir la historia por actividades del proceso (Diseño, Backend, Frontend, Tests, Documentación) y estimar cada bloque con **tres valores** ($V_o, V_m, V_p$). |
+
 
 ### 3.1. Por qué la unidad «día» no era adecuada para Sprints semanales
 En iteraciones de tan solo **7 días naturales**, el «día» es una unidad demasiado gruesa y ambigua:
