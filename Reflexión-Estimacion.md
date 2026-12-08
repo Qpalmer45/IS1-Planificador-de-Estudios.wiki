@@ -59,13 +59,6 @@ En iteraciones de tan solo **7 días naturales**, el «día» es una unidad dema
 * No permite distinguir si una historia exige 2 horas de programación o una jornada completa de 8 horas.
 * Habría sido mucho más efectivo emplear **Puntos de Historia** para comparar el tamaño relativo entre historias (tomando como referencia `1 punto` = un CRUD sencillo con su ruta Flask, vista JS y tests, frente a `5` u `8 puntos` para la heurística de planificación) y desglosar cada historia seleccionada en el *Sprint Planning* en **tareas medidas en horas efectivas (`ph`)**.
 
-### 3.2. Aplicación de la estimación en tres puntos ($VE$) y descomposición del proceso
-Para evitar el sesgo optimista en historias con incertidumbre técnica, cada tarea descompuesta habría debido estimarse mediante un **valor optimista ($V_o$)**, un **valor más probable ($V_m$)** y un **valor pesimista ($V_p$)**:
-
-$$VE = \frac{V_o + 4V_m + V_p}{6}$$
-
-Por ejemplo, en una historia compleja como el reparto automático de horas de estudio (`planificador.py`), considerar un escenario optimista ($V_o = 4\text{ ph}$), uno probable ($V_m = 8\text{ ph}$) y uno pesimista ante conflictos de restricciones ($V_p = 18\text{ ph}$) habría arrojado un valor esperado de $VE = 9\text{ ph}$ (más de una jornada completa de trabajo efectivo por persona), reflejando desde el principio su verdadera envergadura en lugar de subestimarla en «1 o 2 días».
-
 ---
 
 ## 4. Evolución de las Estimaciones a lo Largo de los Sprints (Sprints 1–5)
