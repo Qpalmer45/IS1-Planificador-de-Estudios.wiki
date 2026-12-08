@@ -60,12 +60,12 @@
 | [HU38 Deshacer borrado To-Do](../issues/46) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Extensión sobre `HU27` con ventana temporal de restauración (`≥ 10 s`) y control de propiedad. |
 | [HU39 Aviso de cambios sin guardar](../issues/47) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Diálogo de confirmación ante salida con cambios pendientes en formularios de `HU01`, `HU04` y `HU05`. |
 | [HU40 Modo claro y oscuro](../issues/50) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Selector de tema en navegación con persistencia en `localStorage` y contraste verificado. |
-| [HU41 Ancho del panel principal](../issues/51) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **En revisión.** Rejilla fluida integrada en `main`; pendiente completar verificación responsiva en todas las resoluciones. |
+| [HU41 Ancho del panel principal](../issues/51) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Distribución comprobada en Chromium en cinco tamaños y en tema claro y oscuro. |
 | [HU42 Horario semanal automático](../issues/52) | — | — | — | — | — | — | **Absorbida en HU06, HU07 y HU11.** Cerrada como duplicada de historias ya implementadas. |
 | [HU43 Recuperación de contraseña](../issues/53) | △ | ✅ | ✅ | △ | ✅ | ✅ | **Preparada.** Depende de `HU20`/`HU21` y de definir proveedor SMTP; tokens de un solo uso con caducidad de 30 min. |
 | [HU44 Retos diarios de ajedrez](../issues/54) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Acotada a 5 retos diarios de mate en 1 jugada con respaldo local y validación en servidor. |
 | [HU45 Reto diario de Sudoku](#hu45--resolver-reto-diario-de-sudoku) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como historia independiente; generación determinista y validación de reglas en servidor. |
-| [HU46 Partida rápida de 2048](#hu46--jugar-partida-de-2048-en-descansos) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **En revisión.** Implementada, pendiente de verificar la adaptación a móvil y escritorio. Separada de `HU44` como minijuego independiente ejecutado en cliente con persistencia por usuario. |
+| [HU46 Partida rápida de 2048](#hu46--jugar-partida-de-2048-en-descansos) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Tablero y controles verificados en móvil, tableta y escritorio, con reinicio y persistencia por usuario. |
 | [HU47 Reto de memoria Simon](#hu47--jugar-reto-de-memoria-secuencial-simon) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como minijuego independiente de secuencias con récord local por usuario. |
 | [HU48 Ranking privado con amigos](../issues/55) | △ | ✅ | ✅ | △ | △ | ✅ | **Propuesta.** Agrupa 3 capacidades (amistades, cronómetro real y ranking); debe dividirse en 3 HU atómicas antes de entrar en sprint. |
 
