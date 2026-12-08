@@ -60,7 +60,7 @@
 | [HU38 Deshacer borrado To-Do](../issues/46) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Extensión sobre `HU27` con ventana temporal de restauración (`≥ 10 s`) y control de propiedad. |
 | [HU39 Aviso de cambios sin guardar](../issues/47) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Diálogo de confirmación ante salida con cambios pendientes en formularios de `HU01`, `HU04` y `HU05`. |
 | [HU40 Modo claro y oscuro](../issues/50) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Selector de tema en navegación con persistencia en `localStorage` y contraste verificado. |
-| [HU41 Ancho del panel principal](../issues/51) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Distribución comprobada en Chromium en cinco tamaños y en tema claro y oscuro. |
+| [HU41 Ancho del panel principal](../issues/51) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **En revisión.** A 768 px, las métricas se muestran en tres columnas y el criterio pide dos. |
 | [HU42 Horario semanal automático](../issues/52) | — | — | — | — | — | — | **Absorbida en HU06, HU07 y HU11.** Cerrada como duplicada de historias ya implementadas. |
 | [HU43 Recuperación de contraseña](../issues/53) | △ | ✅ | ✅ | △ | ✅ | ✅ | **Preparada.** Depende de `HU20`/`HU21` y de definir proveedor SMTP; tokens de un solo uso con caducidad de 30 min. |
 | [HU44 Retos diarios de ajedrez](../issues/54) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Acotada a 5 retos diarios de mate en 1 jugada con respaldo local y validación en servidor. |
