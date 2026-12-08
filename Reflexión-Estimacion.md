@@ -20,7 +20,7 @@ Al contrastar la forma en que se estimó inicialmente con los fundamentos de *Es
 ### 2.1. Confusión entre esfuerzo efectivo (`ph` / `pd`) y duración calendario (días)
 En ingeniería del software, **1 persona-día (`pd`)** equivale formalmente a una jornada laboral completa de **8 personas-hora (`ph`)** ($1\text{ pd} = 8\text{ ph}$). Sin embargo, en un proyecto universitario donde los integrantes compaginan la asignatura con otras materias, clases y exámenes, un «día de calendario» no equivale a 8 horas de desarrollo continuo, sino a una fracción reducida (habitualmente entre $1,5$ y $3$ horas efectivas).
 
-Al estimar las historias en «días» sin traducirlas a **horas-persona reales**, una historia estimada en `2 días` se interpretaba mentalmente como 16 horas de trabajo, cuando en la práctica el equipo solo podía dedicarle unas 4 o 5 horas en ese intervalo. Esta discrepancia provocó una **subestimación sistemática del tiempo necesario** para cerrar las historias dentro del plazo previsto.
+Al estimar las historias en «días» sin traducirlas a **horas-persona reales**, una historia estimada en `2 días` se interpretaba mentalmente como 16 horas de trabajo, cuando en la práctica el equipo solo podía dedicarle unas 4 o 5 horas en ese intervalo. Esta discrepancia provocó una **subestimación  del tiempo necesario** para cerrar las historias dentro del plazo previsto.
 
 ### 2.2. Subestimación por omitir actividades del proceso completo (DoD)
 La técnica de **descomposición basada en el proceso** demuestra que la codificación pura representa solo una fracción del esfuerzo total de desarrollo; el análisis, el diseño, la depuración y especialmente las **pruebas** consumen un porcentaje muy elevado del tiempo total.
@@ -31,9 +31,9 @@ En nuestras estimaciones iniciales:
 * Tampoco se incluyó el esfuerzo de **revisión documental y trazabilidad** exigido por la *Definition of Done* (DoD) y las Revisiones Técnicas Formales (RTFs).
 
 ### 2.3. Complejidad oculta e inestabilidad de requisitos iniciales
-La precisión de toda estimación depende directamente de la **estabilidad de los requisitos** y de una correcta delimitación del **ámbito del software** (funciones, rendimiento y restricciones). Al principio, varias Historias de Usuario estaban redactadas con un nivel de granularidad demasiado amplio o presentaban solapamientos (*overlap*) y dependencias implícitas.
+La precisión de toda estimación depende directamente de la **estabilidad de los requisitos** y de una correcta delimitación del **ámbito del software** (funciones, rendimiento y restricciones). Al principio, varias Historias de Usuario estaban redactadas con un nivel de granularidad demasiado amplio o presentaban solapamientos  y dependencias implícitas.
 
-El ejemplo más representativo fue el **motor de planificación automática de horas de estudio (`planificador.py`)**: inicialmente se estimó como una historia de cálculo estándar, pero al implementarla se comprobó que combinar disponibilidad horaria, clases fijas, objetivos semanales por asignatura, prioridad, dificultad y proximidad de exámenes implicaba una complejidad algorítmica muy superior a la prevista, exigiendo múltiples iteraciones de rediseño y pruebas específicas.
+El ejemplo más representativo fue el **motor de planificación automática de horas de estudio (`planificador.py`)**: inicialmente se estimó como una historia de usuario nrmal, pero al implementarla se comprobó que combinar disponibilidad horaria, clases fijas, objetivos semanales por asignatura, prioridad, dificultad y proximidad de exámenes implicaba una complejidad algorítmica muy superior a la prevista, exigiendo múltiples iteraciones de rediseño y pruebas específicas.
 
 ### 2.4. Impacto real en el desarrollo: retrasos y ajuste de alcance
 La subestimación generalizada de las historias tuvo consecuencias directas en la ejecución de los Sprints:
