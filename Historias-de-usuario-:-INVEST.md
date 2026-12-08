@@ -21,7 +21,7 @@
 | HU / Issue | I | N | V | E | S | T | Estado y observación clave |
 |---|---|---|---|---|---|---|---|
 | [HU01 Asignaturas](../issues/1) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Entidad raíz autocontenida; criterios CRUD y aislamiento por usuario verificados. |
-| [HU02 Disponibilidad semanal](../issues/2) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Refinada para configurar franjas horarias por día de la semana con validación de solapamientos y aislamiento. |
+| [HU02 Disponibilidad semanal](../issues/2) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Preparada.** Disponibilidad recurrente pendiente de implementar. Refinada para configurar franjas horarias por día de la semana con validación de solapamientos y aislamiento. |
 | [HU03 Registro de exámenes](../issues/3) | — | — | — | — | — | — | **Absorbida en HU04.** Consolidada para evitar duplicidad de entidades y reglas de importancia manual. |
 | [HU04 Tareas, entregas y exámenes](../issues/4) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Delimitada frente a To-Dos rápidos (`HU27`); incluye validación de fechas (`#48`) y vinculación opcional/obligatoria según tipo. |
 | [HU05 Horario de clases](../issues/5) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Registro autónomo de clases semanales y días no lectivos con control de solapamientos. |
@@ -35,7 +35,7 @@
 | [HU13 Horas deseadas por asignatura](../issues/13) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Objetivo semanal en minutos (`0`–`10080`, con `0` como reparto automático) validado por usuario. |
 | [HU14 Sesiones completadas](../issues/14) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Introduce tabla persistente de sesiones en SQLite con estados `pendiente`, `completada` y `no_realizada`. |
 | [HU15 Replanificación pendiente](../issues/15) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Depende secuencialmente de `HU14`; acotada a sesiones vencidas no realizadas y control de déficit. |
-| [HU16 Perfil de aprendizaje](../issues/16) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Refinada a duración preferida de sesión y franja de concentración, separada del descanso (`HU11`) y del avatar. |
+| [HU16 Perfil de aprendizaje](../issues/16) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Refinada a duración preferida de sesión y franja de concentración, separada del descanso (`HU11`) y del avatar. |
 | [HU17 Importación por imagen](../issues/17) | ✅ | ✅ | ✅ | △ | ✅ | ✅ | **Propuesta.** Incertidumbre técnica acotada mediante flujo asistido de revisión manual previa al guardado en `HU05`. |
 | [HU18 Estadísticas de estudio](../issues/18) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Propuesta.** Consolida `HU22`, `HU24` y `HU25` en un único panel semanal apoyado en los estados de `HU14`. |
 | [HU19 Recordatorios](../issues/19) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Avisos internos en *Inicio* para actividades próximas (`HU04`) con margen configurable (`0`–`365` días). |
@@ -65,7 +65,7 @@
 | [HU43 Recuperación de contraseña](../issues/53) | △ | ✅ | ✅ | △ | ✅ | ✅ | **Preparada.** Depende de `HU20`/`HU21` y de definir proveedor SMTP; tokens de un solo uso con caducidad de 30 min. |
 | [HU44 Retos diarios de ajedrez](../issues/54) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Acotada a 5 retos diarios de mate en 1 jugada con respaldo local y validación en servidor. |
 | [HU45 Reto diario de Sudoku](#hu45--resolver-reto-diario-de-sudoku) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como historia independiente; generación determinista y validación de reglas en servidor. |
-| [HU46 Partida rápida de 2048](#hu46--jugar-partida-de-2048-en-descansos) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como minijuego independiente ejecutado en cliente con persistencia por usuario. |
+| [HU46 Partida rápida de 2048](#hu46--jugar-partida-de-2048-en-descansos) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **En revisión.** Implementada, pendiente de verificar la adaptación a móvil y escritorio. Separada de `HU44` como minijuego independiente ejecutado en cliente con persistencia por usuario. |
 | [HU47 Reto de memoria Simon](#hu47--jugar-reto-de-memoria-secuencial-simon) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Separada de `HU44` como minijuego independiente de secuencias con récord local por usuario. |
 | [HU48 Ranking privado con amigos](../issues/55) | △ | ✅ | ✅ | △ | △ | ✅ | **Propuesta.** Agrupa 3 capacidades (amistades, cronómetro real y ranking); debe dividirse en 3 HU atómicas antes de entrar en sprint. |
 
