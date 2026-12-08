@@ -1,4 +1,4 @@
-> Copia publicada de [`docs/Indice-backlog.md`](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Indice-backlog.md) (commit `a470f33`). Si cambia, se actualiza primero allí.
+> Consulta el [índice del repositorio](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Indice-backlog.md) para el estado actualizado de las historias.
 
 # Índice único del Product Backlog
 
@@ -15,16 +15,16 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 | HU | Issue | Título | Estado en GitHub | Estado en docs | Valor | Prioridad | Estimación | Sprint | Dependencias | Discrepancia |
 |---|---|---|---|---|---|---|---|---|---|---|
 | HU01 | [#1](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/1) | Gestión de asignaturas | Cerrada (completed) | Terminada | Muy alto | Máxima | 1 día | Sprint 2–3 | — | |
-| HU02 | [#2](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/2) | Disponibilidad semanal | Cerrada (completed) | Preparada | Muy alto | Alta | 1 día | Sin asignar | HU05, HU06 (integración) | Docs dicen preparada pero la issue está cerrada |
+| HU02 | [#2](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/2) | Disponibilidad semanal | Abierta | Preparada | Muy alto | Alta | 1 día | Sin asignar | Disponibilidad recurrente por día pendiente. | Docs dicen preparada pero la issue está cerrada |
 | HU03 | [#3](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/3) | Registro de exámenes | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU04 (#4)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/4) | |
 | HU04 | [#4](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/4) | Gestión de tareas, entregas y exámenes | Cerrada (completed) | Terminada | Muy alto | Alta | 2 días | Sprint 4 | HU01 (exámenes) | |
 | HU05 | [#5](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/5) | Horario de clases | Cerrada (completed) | Terminada | Muy alto | Alta | 1 día | Sprint 4 | HU01 | |
 | HU06 | [#6](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | Generación automática del plan de estudio | Cerrada (completed) | Terminada | Muy alto | Máxima | 3 días | Sin asignar | HU01, HU02, HU04, HU05, HU11, HU12, HU13 | |
 | HU07 | [#7](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/7) | Calendario semanal | Cerrada (completed) | Terminada | Muy alto | Máxima | 2 días | Sprint 4 | HU06 (sesiones) | |
 | HU08 | [#8](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/8) | Priorización automática | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU06 (#6)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | |
-| HU09 | [#9](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9) | Horas de inicio y fin de las sesiones | Abierta | Absorbida | — | — | — | — | Absorbida por HU07 | Docs dicen absorbida pero la issue está abierta |
+| HU09 | [#9](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9) | Horas de inicio y fin de las sesiones | Cerrada (duplicada) | Absorbida | — | — | — | — |  | Docs dicen absorbida pero la issue está abierta |
 | HU10 | [#10](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/10) | Edición manual de sesiones | Abierta | Propuesta | Alto | Media-alta | 2 días | Sin asignar | SP, HU06, HU07 | |
-| HU11 | [#11](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/11) | Descansos entre sesiones | Abierta | Terminada | Alto | Sin definir | 1 día | Sin asignar | HU06 (consumo) | Docs dicen terminada pero la issue está abierta |
+| HU11 | [#11](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/11) | Descansos entre sesiones | Cerrada (completed) | Terminada | Alto | Sin definir | 1 día | Sin asignar |  | Docs dicen terminada pero la issue está abierta |
 | HU12 | [#12](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/12) | Dificultad y prioridad de asignaturas | Cerrada (completed) | Terminada | Alto | Sin definir | 1 día | Sprint 4 | HU01; HU04 | |
 | HU13 | [#13](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/13) | Horas deseadas por asignatura | Cerrada (completed) | Terminada | Muy alto | Sin definir | 1 día | Sin asignar | HU01; HU06 (consumo) | |
 | HU14 | [#14](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/14) | Sesiones completadas y estado de seguimiento | Abierta | Propuesta | Medio | Media | 1,5 días | Sin asignar | SP, HU06 | |
@@ -58,17 +58,15 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 | HU42 | [#52](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/52) | Generar y visualizar el horario semanal de estudio automático | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU06 (#6)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6), [HU07 (#7)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/7), [HU09 (#9)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9), [HU11 (#11)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/11) | |
 | HU43 | [#53](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/53) | Recuperación segura de contraseña | Abierta | Preparada | Alto | Alta | 3 días | Sin asignar | HU20, HU21 | |
 | HU44 | [#54](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/54) | Resolver retos diarios de ajedrez para activar la mente | Cerrada (completed) | Terminada | Bajo-medio | Sin definir | 2 días | Sin asignar | Cuenta (progreso por usuario) | |
-| HU45 | [#56](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/56) | Resolver reto diario de Sudoku | Abierta | Terminada | Bajo | Sin definir | 1,5 días | Sin asignar | Por definir | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
-| HU46 | [#57](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/57) | Jugar partida de 2048 en descansos | Abierta | Terminada | Bajo | Sin definir | 1 día | Sin asignar | Por definir | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
-| HU47 | [#58](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/58) | Jugar reto de memoria secuencial (Simon) | Abierta | Terminada | Bajo | Sin definir | 1 día | Sin asignar | Por definir | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
+| HU45 | [#56](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/56) | Resolver reto diario de Sudoku | Cerrada (completed) | Terminada | Bajo | Sin definir | 1,5 días | Sin asignar |  | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
+| HU46 | [#57](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/57) | Jugar partida de 2048 en descansos | Abierta | En revisión | Bajo | Sin definir | 1 día | Sin asignar | Pendiente verificar la adaptación a móvil y escritorio (CA03). | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
+| HU47 | [#58](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/58) | Jugar reto de memoria secuencial (Simon) | Cerrada (completed) | Terminada | Bajo | Sin definir | 1 día | Sin asignar |  | Docs dicen terminada pero la issue está abierta (falta verificar `npm run test:frontend`) |
 | HU48 | [#55](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/55) | Ranking privado de horas reales de estudio con amigos | Abierta | Propuesta | Bajo-medio | Baja | 5 días | Sin asignar | TR, AF | |
 
-## Discrepancias entre GitHub y docs
+## Revisión de estados (G4-G-02)
 
-- HU02 (#2): Docs dicen preparada pero la issue está cerrada.
-- HU09 (#9): Docs dicen absorbida pero la issue está abierta.
-- HU11 (#11): Docs dicen terminada pero la issue está abierta.
-- HU45–HU47 (#56–#58): Docs dicen terminadas pero las issues están abiertas hasta verificar `npm run test:frontend`.
+- HU16 coincide como terminada en la ficha y en la issue #16.
+- HU46 sigue en revisión hasta comprobar su adaptación a móvil y escritorio.
 
 ## Issues que no son historias
 
