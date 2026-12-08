@@ -7,7 +7,7 @@ Proyecto del Grupo 6 del Doble Grado en Matemáticas e Ingeniería Informática 
 | Sprint | Fechas | Qué se trabajó |
 |---|---|---|
 | [Sprint 1](Sprint-1) | 18 sep. – 2 oct. | Definición del producto, primeras historias de usuario y organización del trabajo en GitHub. |
-| [Sprint 2](Sprint-2%3A) | 2 – 20 oct. | Elección de Flask y SQLite. La revisión recoge el registro, el inicio de sesión y la lista rápida de tareas. La gestión de asignaturas continuó en el siguiente sprint. |
+| [Sprint 2](Sprint-2) | 2 – 20 oct. | Elección de Flask y SQLite. La revisión recoge el registro, el inicio de sesión y la lista rápida de tareas. La gestión de asignaturas continuó en el siguiente sprint. |
 | [Sprint 3](Sprint-3) | 20 oct. – 3 nov. | Desarrollo de la gestión de asignaturas y sus apartados individuales. Incorporación de pruebas para comprobar funcionalidades de este sprint y de los anteriores. |
 | [Sprint 4](Sprint-4) | 3 – 17 nov. | Gestión de tareas, entregas, horarios y recordatorios. Incorporación de la dificultad y la prioridad de las asignaturas como datos para la planificación. |
 | [Sprint 5](Sprint-5) | 17 nov. – 1 dic. | Generación del plan semanal, reparto de horas y revisión de las historias de usuario a partir de las RTF. |
@@ -20,10 +20,10 @@ Los [backlogs de cada sprint](https://github.com/Qpalmer45/IS1-Planificador-de-E
 | Para consultar… | Documento |
 |---|---|
 | La correspondencia entre cada HU, su *issue*, sus dependencias y el estado registrado en el último corte del índice | [Índice del Product Backlog](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Indice-backlog.md) |
-| El alcance, la estimación y los criterios de aceptación de una historia | [Catálogo de historias de usuario](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Historias-de-usuario.md) |
+| El alcance, la estimación y los criterios de aceptación de una historia | [Catálogo de historias de usuario](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/entrega-final/Historias-de-usuario.md) |
 | Por qué se revisaron historias solapadas o dependientes | [Análisis INVEST](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Analisis-INVEST-Historias-de-Usuario.md) |
 | Qué riesgos se identificaron y cómo evolucionaron durante los sprints | [Gestión del riesgo](Gestión-del-riesgo) |
-| Qué aprendió el equipo al estimar en días y cómo plantearía nuevas estimaciones | [Reflexión sobre la estimación](Reflexión-sobre-la-estimación) |
+| Qué aprendió el equipo al estimar en días y cómo plantearía nuevas estimaciones | [Reflexión sobre la estimación](Reflexión-Estimacion) |
 
 ## Aplicación y pruebas
 
