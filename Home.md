@@ -4,14 +4,14 @@ Proyecto del Grupo 6 del Doble Grado en Matemáticas e Ingeniería Informática 
 
 ## Evolución del proyecto por sprint
 
-| Sprint | Fechas | Qué se trabajó |
-|---|---|---|
-| [Sprint 1](Sprint-1) | 18 sep. – 2 oct. | Definición del producto, primeras historias de usuario y organización del trabajo en GitHub. |
-| [Sprint 2](Sprint-2) | 2 – 20 oct. | Elección de Flask y SQLite. La revisión recoge el registro, el inicio de sesión y la lista rápida de tareas. La gestión de asignaturas continuó en el siguiente sprint. |
-| [Sprint 3](Sprint-3) | 20 oct. – 3 nov. | Desarrollo de la gestión de asignaturas y sus apartados individuales. Incorporación de pruebas para comprobar funcionalidades de este sprint y de los anteriores. |
-| [Sprint 4](Sprint-4) | 3 – 17 nov. | Gestión de tareas, entregas, horarios y recordatorios. Incorporación de la dificultad y la prioridad de las asignaturas como datos para la planificación. |
-| [Sprint 5](Sprint-5) | 17 nov. – 1 dic. | Generación del plan semanal, reparto de horas y revisión de las historias de usuario a partir de las RTF. |
-| [Sprint Final · guía de trabajo](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Guia_Sprint_Final_IS1.pdf) | Hasta el 15 dic. | Objetivos previstos: verificar las correcciones de las RTF, publicar la aplicación web y preparar la memoria de entrega. |
+| Sprint | Fechas | Duración natural | Qué se trabajó |
+|---|---|---:|---|
+| [Sprint 1](Sprint-1) | 18 sep. – 2 oct. | 14 días | Definición del producto, primeras historias de usuario y organización del trabajo en GitHub. |
+| [Sprint 2](Sprint-2) | 2 – 20 oct. | 18 días | Elección de Flask y SQLite. La revisión recoge el registro, el inicio de sesión y la lista rápida de tareas. La gestión de asignaturas continuó en el siguiente sprint. |
+| [Sprint 3](Sprint-3) | 20 oct. – 3 nov. | 14 días | Desarrollo de la gestión de asignaturas y sus apartados individuales. Incorporación de pruebas para comprobar funcionalidades de este sprint y de los anteriores. |
+| [Sprint 4](Sprint-4) | 3 – 17 nov. | 14 días | Gestión de tareas, entregas, horarios y recordatorios. Incorporación de la dificultad y la prioridad de las asignaturas como datos para la planificación. |
+| [Sprint 5](Sprint-5) | 17 nov. – 1 dic. | 14 días | Generación del plan semanal, reparto de horas y revisión de las historias de usuario a partir de las RTF. |
+| [Sprint Final · guía de trabajo](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Guia_Sprint_Final_IS1.pdf) | Hasta el 15 dic. | — | Objetivos previstos: verificar las correcciones de las RTF, publicar la aplicación web y preparar la memoria de entrega. |
 
 Los [backlogs de cada sprint](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/tree/main/docs/sprint-backlogs) permiten comparar el trabajo seleccionado con el resultado que recoge cada revisión.
 
