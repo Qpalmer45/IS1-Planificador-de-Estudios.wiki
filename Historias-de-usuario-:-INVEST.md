@@ -25,7 +25,7 @@
 | [HU03 Registro de exámenes](../issues/3) | — | — | — | — | — | — | **Absorbida en HU04.** Consolidada para evitar duplicidad de entidades y reglas de importancia manual. |
 | [HU04 Tareas, entregas y exámenes](../issues/4) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Delimitada frente a To-Dos rápidos (`HU27`); incluye validación de fechas (`#48`) y vinculación opcional/obligatoria según tipo. |
 | [HU05 Horario de clases](../issues/5) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Registro autónomo de clases semanales y días no lectivos con control de solapamientos. |
-| [HU06 Generación automática](../issues/6) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Motor semanal de 7 días con reglas deterministas de reparto, bloqueos puntuales y control de déficit. |
+| [HU06 Generación automática](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | △ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Motor semanal de 7 días con reglas deterministas de reparto, bloqueos puntuales y control de déficit. Puede generar sesiones con asignaturas (HU01) o con tareas y entregas planificables (HU04). Un examen aislado no genera sesiones. Véase la justificación de INVEST en 4.4. |
 | [HU07 Calendario semanal](../issues/7) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **Terminada.** Vista semanal cronológica que absorbe `HU09` e incluye estado vacío y resumen en *Inicio*. |
 | [HU08 Priorización automática](../issues/8) | — | — | — | — | — | — | **Absorbida en HU06.** Regla interna de ordenación consolidada dentro del motor de planificación. |
 | [HU09 Horas de las sesiones](../issues/9) | — | — | — | — | — | — | **Absorbida en HU07.** Integrada como criterio de aceptación (`CA02`) de las tarjetas del calendario semanal. |
@@ -95,3 +95,15 @@ La propuesta `HU48` (*Ranking privado de horas reales de estudio con amigos*) ag
   2. **Registro cronometrado de sesiones reales de estudio:** Cronómetro con control de pausas que persiste el tiempo efectivo estudiado en SQLite, aportando valor individual al estudiante con independencia de la red social (2 días).
   3. **Ranking privado entre amigos:** Clasificación semanal, mensual y acumulada calculada en servidor exclusivamente entre amistades aceptadas con consentimiento activo de privacidad (1,5 días).
 
+### 4.4. HU06: justificación de INVEST
+
+| Criterio | Valoración y evidencia |
+|---|---|
+| I · Independiente | Parcial. El motor calcula una vista previa con asignaturas o con tareas y entregas planificables. Sin estos datos, o con un examen aislado, devuelve una semana sin sesiones. Las clases y los días libres (HU05), los descansos personalizados (HU11), la prioridad y dificultad (HU12), los objetivos explícitos (HU13) y las preferencias (HU16) ajustan el cálculo cuando están disponibles. El rango diario general tiene valores por defecto y HU02, que define franjas recurrentes por día, sigue pendiente. |
+| N · Negociable | El resultado acordado es un plan semanal que respeta restricciones y muestra el déficit. El equipo puede ajustar las reglas de reparto manteniendo ese resultado. |
+| V · Valiosa | El estudiante obtiene una propuesta de horario y puede ver qué objetivos quedan sin cubrir. |
+| E · Estimable | Se estimó en tres días por el trabajo de reparto en el servidor y de bloqueos puntuales en la interfaz. La cifra es la estimación de la ficha. |
+| S · Pequeña | El incremento se acotó a generar y recuperar una vista previa de siete días en el navegador. La edición y el seguimiento persistente de sesiones quedaron en historias propias. |
+| T · Comprobable | [Las pruebas del motor](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/tests/test_planificador.py) cubren clases, bloqueos y validación. [Las pruebas de objetivos](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/tests/test_objetivos_semanales.py) cubren el reparto y [las de interfaz](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/tests/plan.test.js) la recuperación del último plan. |
+
+La independencia parcial se comprobó sobre 73873c5 con cuatro casos: sin datos, solo asignatura, solo tarea sin asignatura y solo examen. El motor generó sesiones en los dos casos intermedios.
