@@ -19,7 +19,7 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 | HU03 | [#3](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/3) | Registro de exámenes | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU04 (#4)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/4) | |
 | HU04 | [#4](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/4) | Gestión de tareas, entregas y exámenes | Cerrada (completed) | Terminada | Muy alto | Alta | 2 días | Sprint 4 | HU01 (exámenes) | |
 | HU05 | [#5](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/5) | Horario de clases | Cerrada (completed) | Terminada | Muy alto | Alta | 1 día | Sprint 4 | HU01 | |
-| HU06 | [#6](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | Generación automática del plan de estudio | Cerrada (completed) | Terminada | Muy alto | Máxima | 3 días | Sin asignar | HU01, HU02, HU04, HU05, HU11, HU12, HU13 | |
+| HU06 | [#6](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | Generación automática del plan de estudio | Cerrada (completed) | Terminada | Muy alto | Máxima | 3 días | Sin asignar | Para producir sesiones: HU01 o tareas y entregas planificables de HU04. Opcionales: HU05, HU11, HU12, HU13 y HU16. HU02 sigue pendiente | |
 | HU07 | [#7](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/7) | Calendario semanal | Cerrada (completed) | Terminada | Muy alto | Máxima | 2 días | Sprint 4 | HU06 (sesiones) | |
 | HU08 | [#8](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/8) | Priorización automática | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por [HU06 (#6)](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/6) | |
 | HU09 | [#9](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/issues/9) | Horas de inicio y fin de las sesiones | Cerrada (duplicada) | Absorbida | — | — | — | — | Absorbida por HU07 |  |
@@ -67,6 +67,14 @@ Primera versión. Tabla de correspondencia entre identificador de HU, número de
 
 - HU16 coincide como terminada en la ficha y en la issue #16.
 - HU46 verificada en Chromium a tamaños de móvil, tableta y escritorio.
+
+## Decisión de alcance de la entrega final
+
+El equipo mantiene en la entrega los minijuegos y la personalización ya integrados. Los minijuegos se incorporaron como una opción de ocio breve durante las pausas de estudio, con la intención de ofrecer una actividad ligera antes de retomar el trabajo. La personalización permite adaptar la interfaz a las preferencias del usuario.
+
+Al revisar el alcance para el cierre, el equipo consideró que HU10 (editar sesiones), HU14 (marcar sesiones como completadas) y HU15 (replanificar sesiones pendientes) requerían cambios más amplios. Editar y hacer seguimiento entre semanas exige guardar las sesiones y sus estados. Además, la replanificación de HU15 depende del seguimiento de HU14 y debe respetar las restricciones del plan original. Por eso las tres historias quedan en el Product Backlog para un incremento posterior. En este cierre se priorizan la estabilidad del planificador semanal y la comprobación de las correcciones de las RTF.
+
+Esta justificación se documenta durante el cierre y recoge la valoración actual del equipo.
 
 ## Issues que no son historias
 
