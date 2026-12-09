@@ -1,8 +1,12 @@
 # Sprint 2 — Selección de tecnologías y diseño inicial
 
 Número del sprint: 2  
-Duración: 2 semanas (02/10/2026 - 20/10/2026)  
+Duración prevista: 2 semanas. Periodo registrado: 18 días naturales (02/10/2026–20/10/2026)  
 Estado: Finalizado  
+
+## Duración del Sprint 2
+
+**Nota añadida al preparar la entrega final.** Según recuerda el equipo, la presentación del Sprint 2 se aplazó hasta la siguiente clase. El equipo tomó la nueva fecha de presentación como cierre, por lo que el periodo registrado fue de 18 días naturales.
 
 ## Objetivo del sprint (Sprint Goal)
 Seleccionar la pila tecnológica de la aplicación e implementar/diseñar la estructura base y las funcionalidades de registro, inicio de sesión, lista de To-Dos, gestión de asignaturas y apartado individual por asignatura. 
