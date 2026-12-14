@@ -20,4 +20,6 @@ El 27 de noviembre se amplió la ficha. Desde entonces, uno de sus criterios exi
 
 **Comprobación para el Sprint Final:** crear dos To-Dos que contengan «álgebra» en el título, marcar uno como completado, buscar «álgebra» y seleccionar «Pendientes». Debe aparecer únicamente el pendiente. Al borrar la búsqueda debe mantenerse el filtro de estado y conservarse ambos registros. El resultado de esta comprobación permitirá actualizar la ficha y el índice con el mismo estado.
 
+**Actualización del 14/12/2026.** En el [commit dbb464c](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/commit/dbb464c9c267b4e22e73d20352a8ed7e6fcfd97f) se completó la búsqueda por título de HU27 y se verificó su combinación con el filtro de estado. HU28 y HU29 se contabilizan dentro de HU27. También se ajustaron las métricas de Inicio de HU41. HU27 y HU41 figuran como terminadas en el [índice actualizado](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Indice-backlog.md).
+
 [Índice del backlog con el corte de noviembre](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/71afe39/docs/Indice-backlog.md) · [Catálogo de historias al 6 de diciembre](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/71afe39/docs/Historias-de-usuario.md)
